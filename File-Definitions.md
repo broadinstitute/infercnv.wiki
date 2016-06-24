@@ -15,8 +15,16 @@ _(Optional, contains which genes are viewed and their order)_
 - This is used to order the expression data in genomic order.
 - Contigs/chr will be ordered by first appearance in this file.
 - [Example Position File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_genomic_positions.txt)
+
+### Making Genomic Position File
 - Some Genomic Position Files have been generated from common references and made available at [TrinityCTAT](https://data.broadinstitute.org/Trinity/CTAT/cnv/).
 - To generate a Genomic Positions file from a GTF file please use the [gtf_to_position_file.py](https://github.com/broadinstitute/inferCNV/tree/master/src) script provided in the src directory.
+
+```
+python ./src/gtf_to_position_file.py your_reference.gtf your_gen_pos.txt
+```
+(This command should work in both Python 2.X and 3.X environments).
+
 
 ### References File
 _(Optional, useful when working with controls/reference files)_
