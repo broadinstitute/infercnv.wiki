@@ -4,7 +4,8 @@ The resulting cnv.pdf file from the [quick start](https://github.com/broadinstit
 ![Test Single-Cell CNV Data](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
 
 #### Rows
-The rows of the figure are cell observations. At the very top are reference observations; the matrix is separated horizontally between reference and non-reference cells (or observations). Non-reference cells are positioned using hierarchical clustering using euclidean distance and average linkage. Reference cells are in the order given by the --ref parameter.
+The rows of the both heatmaps in the visualization are cells.
+The heatmaps are separated horizontally between reference and non-reference cells (or observations) with a color bar indicating different contig regions (by color change). The very top heatmap is comprised of reference observations; the lower heatmap is contains non-reference cells (observations). Non-reference cells are positioned using hierarchical clustering using euclidean distance and average linkage. Reference cells are in the order given by the --ref parameter.
 
 The columns of the figure are genes separated as contigs/chromosomes. Contigs are ordered as they first appear in the genomic_position file.
 
