@@ -1,7 +1,9 @@
 ## Quick Start
 To use clone the git hub repo:
 
+```
 git clone https://github.com/broadinstitute/inferCNV.git
+```
 
 and then move into the inferCNV folder and call the following function: 
 
