@@ -1,7 +1,7 @@
 ### Interpretation
 The resulting cnv.pdf file should look like the following figure.
 
-![Test Single-Cell CNV Data](example/example.jpg)
+![Test Single-Cell CNV Data](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
 
 The rows of the figure are cell observations. At the very top are reference observations; the matrix is separated horizontally between reference and not-reference cells. Non-reference cells are positioned using hierarchical clustering using euclidean distance and average linkage. Reference cells are in the order given by the --ref parameter.
 
