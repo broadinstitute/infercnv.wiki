@@ -16,6 +16,6 @@ There are several files that may be needed depending on the analysis. These file
 
 ### References File (Optional, useful when working with controls/reference files).
 - This is a simple text file with the names of the cells that should be treated as references or controls.
-- Cell names should be identical to the cell name sin the Expression Matrix.
+- Cell names should be identical to the cell names in the Expression Matrix.
 - Cell names should be comma delimited and can be on an arbitrary number of lines.
 - [Example References File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_refs.txt)
