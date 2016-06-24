@@ -8,14 +8,15 @@ _(REQUIRED, this is the data matrix)_
 - Gene names in the expression matrix should match gene names in the genomic positions file.
 - Example - Please look at example_expression.txt in the example directory of the download for an example.
 
-### Genomic Positions
+### Genomic Position Files
 _(Optional, contains which genes are viewed and their order)_
 - This is a tab delimited file of 4 columns (gene name, contig/chr, start position, stop position).
 - Gene name should match the expression matrix row labels.
 - This is used to order the expression data in genomic order.
 - Contigs/chr will be ordered by first appearance in this file.
-- Please look at the "toy" example data for a small but accurate example.
 - [Example Position File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_genomic_positions.txt)
+- Some Genomic Position Files have been generated from common reference and made available at [TrinityCTAT](https://data.broadinstitute.org/Trinity/CTAT/cnv/).
+- To generate a Genomic Positions file from a GTF file please use the gtf_to_position_file.py script provided in the src directory.
 
 ### References File
 _(Optional, useful when working with controls/reference files)_
