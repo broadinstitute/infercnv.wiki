@@ -6,7 +6,7 @@ _(REQUIRED, this is the data matrix)_
 - The file should be tab delimited.
 - It is also expected that the matrix will be genes (rows) by cells (columns) and that the gene and cells are labeled.
 - Gene names in the expression matrix should match gene names in the genomic positions file.
-- Please look at the example data for a small but accurate example.
+- Example - Please look at example_expression.txt in the example directory of the download for an example.
 
 ### Genomic Positions
 _(Optional, contains which genes are viewed and their order)_
