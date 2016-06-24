@@ -1,0 +1,1 @@
+Controls can be used to describe natural variation that is not natural and not interesting in visualization.
