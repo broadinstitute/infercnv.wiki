@@ -9,6 +9,6 @@ Controls can be used to describe natural variation that are common in normal phe
 ### 3. Analysis with multiple (2) reference groups.
 
 ```
-./R/inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf example.pdf --ref example/example_refs.txt --vis_bound_threshold " -1,1" example/example_expression.txt example/example_genomic_positions.txt
+./R/inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf example.pdf --ref example/example_refs.txt --vis_bound_threshold "-1,1" example/example_expression.txt example/example_genomic_positions.txt
 ```
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
