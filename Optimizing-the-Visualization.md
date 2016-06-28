@@ -11,7 +11,7 @@ inferCNV.R --help
 
 2. **--transform** : Input data is expected to be Log2(TPM+1), if it is instead TPM use this flag to have data transformed to the correct scale on load.
 
-3. **--cutoff** : All genes that do not have an average expression of this value in ### space are removed. The larger the value, the less genes will be used for analysis. It is recommended a cutoff is used unless your data is already pre-filtered. Single-cell RNA-Seq data can have many genes lowly expressed, noisy genes.
+3. **--cutoff** : All genes that do not have an average expression of this value in log2((TPM+1)/10) space are removed. The larger the value, the less genes will be used for analysis. It is recommended a cutoff is used unless your data is already pre-filtered. Single-cell RNA-Seq data can have many genes lowly expressed, noisy genes.
 
 4. If positional files are given, genes are reordered to the order given with the files. Genes not in the files are removed.
 
