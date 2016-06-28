@@ -1,1 +1,30 @@
-Several functionality are available to customize the view on your data.
+Several functionality are available to customize the view on your data. Here they are described in the order that they are applied to your data. You can also get a usage for all available arguments with either of the following commands.
+
+```
+inferCNV.R -h
+inferCNV.R --help
+```
+
+1. Expression data and positional data is read into the system.
+
+**--transform** : Input data is expected to be Log2(TPM+1), if it is instead TPM use this flag to have data transformed to the correct scale on load.
+
+**--cutoff** : All genes that do not have an average expression of this value in ### space are removed. The larger the value, the less genes will be used for analysis. It is recommended a cutoff is used unless your data is already pre-filtered. Single-cell RNA-Seq data can have many genes lowly expressed, noisy genes.
+
+**--max_centered_expression** : After data is centered, any value above or below this value is set to this value or -1 * this value (depending on if the original value was positive or negative). This thresholding is used to reduce the effect of outlier within a cell.
+
+**--window** : A moving average is used to smooth expression of a cell along genomically ordered genes. Window defines the length of the window used for smoothing. The larger the window the less variable / smoother the data will look. Making this variable larger or smaller modulates focus on smoothing of noise (large values) with sensitivity to changes held by small groups of contiguous genes (smaller values). This value should be positive and odd.
+
+**--noise_filter** : This adds an additional
+
+**--tail** : The beginning and ends of contigs are less
+
+**--vis_bound_threshold** : The values in the visualization are bound to a max / min of this value and -1 * value. This allows a more vivid use of the color gradient. If a small number of outliers in the expression matrix exist they will take the most extreme color in the color palette, leaving the rest of the values washed out. This place can be optionally used to give 
+
+**--color_safe** : Adding this flag to a call to the program switches the colors used in the matrices of the figure to a color-safe palette.
+
+
+
+
+
+
