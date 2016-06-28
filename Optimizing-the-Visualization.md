@@ -30,7 +30,7 @@ inferCNV.R --help
 
 11. Current values are written to a file as output.
 
-12. **--vis_bound_threshold** : The values in the visualization are bound to a max / min of this value and -1 * value. This allows a more vivid use of the color gradient. If a small number of outliers in the expression matrix exist they will take the most extreme color in the color palette, leaving the rest of the values washed out.
+12. **--vis_bound_threshold** : The values in the visualization are bound to a max / min of this value and -1 * value. This allows a more vivid use of the color gradient. If a small number of outliers in the expression exist they will take the most extreme color in the color palette, leaving the rest of the values washed out.
 
 13. **--color_safe** : Adding this flag to a call to the program switches the colors used in the matrices of the figure to a color-safe palette.
 
