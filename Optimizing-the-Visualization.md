@@ -1,4 +1,4 @@
-Several functionality are available to customize the view on your data. Here they are described in the order that they are applied to your data. You can also get a usage for all available arguments with either of the following commands.
+Several functionality are available to customize the view on your data. Here they are described in the order that they are applied to your data with mention of the other steps in the analysis for context. You can also get a usage for all available arguments with either of the following commands.
 
 ```
 inferCNV.R -h
