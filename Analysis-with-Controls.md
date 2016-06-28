@@ -1,1 +1,2 @@
-Controls can be used to describe natural variation that is not natural and not interesting in visualization.
+Controls can be used to describe natural variation that are common in normal phenotypes and less interesting in visualizing CNVs associated with a disease phenotype.
+
