@@ -5,7 +5,7 @@ Controls can be used to describe natural variation that are common in normal phe
 Text
 
 ```
-./R/inferCNV.R --cutoff 4.5 --noise_filter 0.3 --pdf example_no_ref.pdf --vis_bound_threshold "-1,1" example/example_expression_no_ref.txt example/example_genomic_positions.txt
+./R/inferCNV.R --cutoff 4.5 --noise_filter 0.3 --pdf example_no_ref.pdf --vis_bound_threshold " -1,1" example/example_expression_no_ref.txt example/example_genomic_positions.txt
 ```
 
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_no_ref.jpg)
@@ -15,7 +15,7 @@ Text
 Text
 
 ```
-./R/inferCNV.R --cutoff 4.5 --noise_filter 0.3 --pdf example_one_ref.pdf --ref example/example_refs.txt --vis_bound_threshold "-1,1" example/example_expression_one_ref.txt example/example_genomic_positions.txt
+./R/inferCNV.R --cutoff 4.5 --noise_filter 0.3 --pdf example_one_ref.pdf --ref example/example_refs.txt --vis_bound_threshold " -1,1" example/example_expression_one_ref.txt example/example_genomic_positions.txt
 ```
 
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_one_ref.jpg)
@@ -25,6 +25,6 @@ Text
 Text
 
 ```
-./R/inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf example.pdf --ref example/example_refs.txt --vis_bound_threshold "-1,1" example/example_expression.txt example/example_genomic_positions.txt
+./R/inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf example.pdf --ref example/example_refs.txt --vis_bound_threshold " -1,1" example/example_expression.txt example/example_genomic_positions.txt
 ```
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
