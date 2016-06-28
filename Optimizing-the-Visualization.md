@@ -17,7 +17,7 @@ inferCNV.R --help
 
 **--noise_filter** : This adds an additional
 
-**--tail** : The beginning and ends of contigs are less
+**--tail** : In the visualization, the beginning and ends of contigs are less reliable measurements due to the moving average. The beginning and end tails are clipped and not shown in the output figure or matrix. These clipped regions, by default, are of the length of (window-1)/2 where window is the value given in --window. When this value is too long for an unusually short contig, the value is 1/3 the length of the contig. Those are the default behavior, if this flag is given with a value, that value is used for the length of the ends clipped off of each contig.
 
 **--vis_bound_threshold** : The values in the visualization are bound to a max / min of this value and -1 * value. This allows a more vivid use of the color gradient. If a small number of outliers in the expression matrix exist they will take the most extreme color in the color palette, leaving the rest of the values washed out. This place can be optionally used to give 
 
