@@ -22,7 +22,7 @@ This will run the test example data and should produce the below figure given a 
 
 ## Requirements
 - Python (2.X or 3.X)
-- R (tested in R version 3.2.1)
+- R (tested in R version 3.2.1 (2015-06-18) -- "World-Famous Astronaut")
 - R libraries required include: GMD, ape, RColorBrewer, optparse, logging
 
 ## Expectations
