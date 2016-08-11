@@ -64,4 +64,4 @@ If groups of observations are generated (for instance by the --obs_groups argume
 
 ### observations_dendrogram.txt
 
-A Newick output of the observation matrix dendrogram so that it can be reconstructed if needed.
+A newick output of the observation matrix dendrogram so that it can be reconstructed.
