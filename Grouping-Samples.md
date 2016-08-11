@@ -23,7 +23,7 @@ Example command and result:
   --pdf example_auto_obs.pdf \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
-  --obs_groups 10 \
+  --obs_groups 20 \
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
@@ -41,7 +41,7 @@ Example command and result:
   --pdf example_auto_contig_2.pdf \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
-  --obs_groups 5 \
+  --obs_groups 20 \
   --obs_cluster_contig 2 \
   example/example_expression.txt example/example_genomic_positions.txt
 ```
