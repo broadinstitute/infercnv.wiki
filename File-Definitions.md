@@ -56,11 +56,11 @@ All references and associated measurement as shown in the visualization.
 
 ### *_members.txt
 
-If groups of observation are generated ( for instance, by the *** argument), sample (cell) names in each group of observations are recorded in their separate files. The naming indicates, which cluster group and what way the observations were clustered. "General" indicates clustering using all genomic positions; a contig name indicates clustering just by that contig while visualization all the data).
+If groups of observation are generated (for instance, by the --obs_groups argument), the names of samples (cells) in each group of observations are recorded in separate files. The file names indicate the cluster group and the method observations were clustered. "General" indicates clustering using all genomic positions; a contig name indicates clustering just by that contig (see --obs_cluster_contig).
 
 ### observation_groupings.txt
 
-If groups of observations are generated (for instance by the *** argument), sample (cell) name, cluster membership, and color shown in the figure are recorded here.
+If groups of observations are generated (for instance by the --obs_groups argument), sample (cell) name, cluster membership, and color (shown in the figure) are recorded here.
 
 ### observations_dendrogram.txt
 
