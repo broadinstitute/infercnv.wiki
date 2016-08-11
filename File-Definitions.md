@@ -43,16 +43,16 @@ Please let us know if there are other files that would be helpful as you explore
 
 ### expression_pre_vis_transform.txt
 
-The expression matrix after all manipulation except the last transform for data visualization (). To better visualize the expression, measurements can be bounded using the *** argument. Although helpful in making visualization more vivid in the presence of outliers, this matrix before this last visualization transformation may be more appropriate.
+This is the expression matrix after all data manipulation except the last transform for data visualization. The last step of preparing data for visualization allows one to bound measurements (using the --vis_bound_threshold argument). Although helpful in making visualization more vivid in the presence of outliers, this may not be as appropriate for additional analysis. The matrix before this bounding is given here.
 
 ### observations.txt
 
-All observations and measurements as shown in the visualization.
+All observations and associated measurements as shown in the visualization.
 
 ### references.txt
 _(Optional, only generated when reference cells are indicated)_
 
-All references and measurement as shown in the visualization.
+All references and associated measurement as shown in the visualization.
 
 ### *_members.txt
 
