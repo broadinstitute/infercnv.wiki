@@ -8,9 +8,9 @@ Groups of reference (control/normal) samples can be given as an input file (--re
 
 ### Observation Groups
 
-Groups of observation samples can be made automatically with the --obs_groups argument. Here we request ### groups of observation using the example data. This results in two changes:
+Groups of observation samples can be made automatically with the --obs_groups argument. Here we request 10 groups of observation using the example data. This results in two changes:
 
-1. The color bar for the row changes coloring to indicate groups.
+1. The color bar for the row changes coloring to indicate groups. In this example seen at the bottom (many small groups are generated).
 2. An file is output per observation group with sample (cell) membership (see output files in [file definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)).
 
 Example command and result:
@@ -27,14 +27,23 @@ Example command and result:
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
-![]()
+![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_auto_obs.jpg)
 
-It cam be specified to cluster the observation only by a specific contig and not all genomic positions. This helps separate observations given a specific area of interest, here we show the command to make ### groups of observation based on clustering on the ### contig.
+It may be more affective to cluster the observations only by a specific contig and not all genomic positions. This helps separate observations given a specific area of interest, here we show the command to make 5 groups of observations based on clustering on the "2" contig found in the genomic positions file.
 
 Example command and result:
 
 ```
-
+./R/inferCNV.R \
+  --ref_groups "1:235,236:280" \
+  --cutoff 4.5 \
+  --noise_filter 0.3 \
+  --pdf example_auto_contig_2.pdf \
+  --ref example/example_refs.txt \
+  --vis_bound_threshold " -1,1" \
+  --obs_groups 5 \
+  --obs_cluster_contig 2 \
+  example/example_expression.txt example/example_genomic_positions.txt
 ```
 
 ![]()
