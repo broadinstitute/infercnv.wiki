@@ -18,8 +18,8 @@ Both heat maps can be used in interpretation and focus on different information.
 
 __Interpreting Observations__
 
-The lower heat map in the example.pdf (shown above) uncovers patterns of expression consistent with genomic order that are not in the reference. One can infer these increases and decreased in expression to be a result of copy number variation. In this example we see deletions of Chr1p and Chr19q which are characteristic of oligodendroglioma.
+The lower heat map in the quickstart.pdf (shown above) uncovers patterns of expression consistent with genomic order that are not in the reference. One can infer these increases and decreased in expression to be a result of copy number variation. In this example we see deletions of Chr1p and Chr19q which are characteristic of oligodendroglioma.
 
 __Interpreting References__
 
-The upper heat map in the example.pdf (shown above) shows no real pattern and is primarily white. This tells us that the cells (reference and observation) have been treated in such a way the signal in the references has been removed and is not driving patterns in the observations. If columns of variation in the observations also appeared in the references, one could not be sure that signal is specific to the phenotype of the observation cells. Refer to [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls) for a walkthrough on how to use reference (control) samples.
+The upper heat map in the quickstart.pdf (shown above) shows no real pattern and is primarily white. This tells us that the cells (reference and observation) have been treated in such a way the signal in the references has been removed and is not driving patterns in the observations. If columns of variation in the observations also appeared in the references, one could not be sure that signal is specific to the phenotype of the observation cells. Refer to [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls) for a walkthrough on how to use reference (control) samples.
