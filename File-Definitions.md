@@ -37,7 +37,7 @@ _(Optional, useful when working with controls/reference files)_
 
 ## Output Files
 
-A directory of output files is generated per run. This output directory can be found in the location the output pdf is made and is named the same name as the output pdf is named excluding the extension. Several files are provided in the directory to enable further analysis. Please let us know if there are other files that would be helpful as you explore your results!
+A directory of output files is generated per run. This output directory can be found in the same location as the output pdf and is named the same name as the output pdf (excluding the extension). Several files are provided in the directory to enable further analysis. Please let us know if there are other files that would be helpful as you explore your results!
 
 ### expression_pre_vis_transform.txt
 
