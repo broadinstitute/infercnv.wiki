@@ -1,0 +1,14 @@
+## Rational
+
+When exploring the visualization, often it is interesting to select groups of cells that have certain patterns. We allow the ability to automatically cut references and observations in to groupings. This is done by cutting the dendrogram of the sample clustering at the height that would make the required number of groups. Additionally, we allow flexibility in how the observations are clustered (either by all genomic regions or by a specific contig (which must exist in your genome position file). Manipulating the clustering can generate different dendrograms and result in different groups when the dendrogram is cut.
+
+### Reference Groups
+
+Groups of reference (control/normal) samples can be given as an input file (--ref) or can be requested to be made automatically during analysis (--ref_groups). Please note, reference groups dramatically affect the visualization. Each reference group's signal is removed from the observation. For more go through this [walkthrough](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls).
+
+### Observation Groups
+
+Groups of observation samples can be made automatically with the --obs_groups argument. Here we request ### groups of observation using the example data. This results in two changes:
+
+1. The color bar for the row changes coloring to indicate groups.
+2. An file is output per observation group with sample (cell) membership (see output files in [file definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)).
