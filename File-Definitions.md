@@ -52,7 +52,7 @@ All observations and associated measurements as shown in the visualization.
 ### references.txt
 _(Optional, only generated when reference cells are indicated)_
 
-All references and associated measurement as shown in the visualization.
+All references and associated measurements as shown in the visualization.
 
 ### *_members.txt
 
