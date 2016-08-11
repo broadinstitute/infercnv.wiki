@@ -3,3 +3,4 @@
 3. [File Definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
 4. [Optimizing the Visualization](https://github.com/broadinstitute/inferCNV/wiki/Optimizing-the-Visualization)
 5. [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls)
+6. [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
