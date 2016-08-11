@@ -1,4 +1,4 @@
-The resulting example.pdf file from the [quick start](https://github.com/broadinstitute/inferCNV/wiki) should look like the following figure.
+The resulting quickstart.pdf file from the [quick start](https://github.com/broadinstitute/inferCNV/wiki) should look like the following figure.
 
 ![Test Single-Cell CNV Data](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
 
