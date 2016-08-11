@@ -12,3 +12,21 @@ Groups of observation samples can be made automatically with the --obs_groups ar
 
 1. The color bar for the row changes coloring to indicate groups.
 2. An file is output per observation group with sample (cell) membership (see output files in [file definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)).
+
+Example command and result:
+
+```
+
+```
+
+![]()
+
+It cam be specified to cluster the observation only by a specific contig and not all genomic positions. This helps separate observations given a specific area of interest, here we show the command to make ### groups of observation based on clustering on the ### contig.
+
+Example command and result:
+
+```
+
+```
+
+![]()
