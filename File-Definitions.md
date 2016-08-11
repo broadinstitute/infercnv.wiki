@@ -1,4 +1,6 @@
-There are several files that may be needed depending on the analysis. These files are described here.
+There are several files that may be needed depending on the analysis. These files, as well as, files output by inferCNV are described here.
+
+## Input Files
 
 ### Expression Matrix
 _(REQUIRED, this is the data matrix)_
@@ -32,3 +34,20 @@ _(Optional, useful when working with controls/reference files)_
 - Cell names should be identical to the cell names in the Expression Matrix.
 - Cell names should be comma delimited and can be on an arbitrary number of lines.
 - [Example References File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_refs.txt)
+
+## Output Files
+
+A directory of output files is generated per run. This output directory can be found in the location the output pdf is made and is named the same name as the output pdf is named excluding the extension. Several files are provided in the directory to enable further analysis. Please let us know if there are other files that would be helpful as you explore your results!
+
+### expression_pre_vis_transform.txt
+
+### observations.txt
+
+### references.txt (Optional, only generated when reference cells are indicated)
+
+### *_members.txt
+
+### observation_groupings.txt
+
+### observations_dendrogram.txt
+###
