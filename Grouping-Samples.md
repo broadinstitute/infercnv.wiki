@@ -10,8 +10,8 @@ Groups of reference (control/normal) samples can be given as an input file (--re
 
 Groups of observation samples can be made automatically with the --obs_groups argument. Here we request 10 groups of observation using the example data. This results in two changes:
 
-1. The color bar for the row changes coloring to indicate groups. In this example seen at the bottom (many small groups are generated).
-2. An file is output per observation group with sample (cell) membership (see output files in [file definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)).
+1. The row color bar (left) indicates sample groups. In this example seen at the bottom (many small groups are generated).
+2. A file is output per observation group with sample (cell) membership (see output files in [file definitions](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)).
 
 Example command and result:
 
