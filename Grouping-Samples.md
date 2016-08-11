@@ -4,7 +4,7 @@ When exploring the visualization, often it is interesting to select groups of ce
 
 ### Reference Groups
 
-Groups of reference (control/normal) samples can be given as an input file (--ref) or can be requested to be made automatically during analysis (--ref_groups). Please note, reference groups dramatically affect the visualization. Each reference group's signal is removed from the observation. For more go through this [walkthrough](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls).
+Groups of reference (control/normal) samples can be given as an input file (--ref) or can be requested to be made automatically during analysis (--ref_groups). Please note, reference groups dramatically affect the visualization. Each reference group's signal is removed from the observation. Rea more [here](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls).
 
 ### Observation Groups
 
