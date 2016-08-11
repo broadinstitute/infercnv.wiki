@@ -46,4 +46,4 @@ Example command and result:
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
-![]()
+![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_auto_contig_2.jpg)
