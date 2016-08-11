@@ -18,7 +18,7 @@ _(Optional, contains which genes are viewed and their order)_
 - Contigs/chr will be ordered by first appearance in this file.
 - [Example Position File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_genomic_positions.txt)
 
-### Making Genomic Position File
+### Making a Genomic Position File
 - Some Genomic Position Files have been generated from common references and made available at [TrinityCTAT](https://data.broadinstitute.org/Trinity/CTAT/cnv/).
 - To generate a Genomic Positions file from a GTF file please use the [gtf_to_position_file.py](https://github.com/broadinstitute/inferCNV/tree/master/src) script provided in the src directory.
 
@@ -41,13 +41,25 @@ A directory of output files is generated per run. This output directory can be f
 
 ### expression_pre_vis_transform.txt
 
+The expression matrix after all manipulation except the last transform for data visualization (). To better visualize the expression, measurements can be bounded using the *** argument. Although helpful in making visualization more vivid in the presence of outliers, this matrix before this last visualization transformation may be more appropriate.
+
 ### observations.txt
 
-### references.txt (Optional, only generated when reference cells are indicated)
+All observations and measurements as shown in the visualization.
+
+### references.txt
+_(Optional, only generated when reference cells are indicated)_
+
+All references and measurement as shown in the visualization.
 
 ### *_members.txt
 
+If groups of observation are generated ( for instance, by the *** argument), sample (cell) names in each group of observations are recorded in their separate files. The naming indicates, which cluster group and what way the observations were clustered. "General" indicates clustering using all genomic positions; a contig name indicates clustering just by that contig while visualization all the data).
+
 ### observation_groupings.txt
 
+If groups of observations are generated (for instance by the *** argument), sample (cell) name, cluster membership, and color shown in the figure are recorded here.
+
 ### observations_dendrogram.txt
-###
+
+A Newick output of the observation matrix dendrogram so that it can be reconstructed if needed.
