@@ -44,7 +44,7 @@ With this change we see the reference heat map to be generally devoid of color, 
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
-  --pdf example.pdf \
+  --pdf example_two_ref.pdf \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
   example/example_expression.txt example/example_genomic_positions.txt
