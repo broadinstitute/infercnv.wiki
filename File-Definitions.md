@@ -23,7 +23,11 @@ _(Optional, contains which genes are viewed and their order)_
 - To generate a Genomic Positions file from a GTF file please use the [gtf_to_position_file.py](https://github.com/broadinstitute/inferCNV/tree/master/src) script provided in the src directory.
 
 ```
+# By Default use gene_id as the name of your feature
 python ./src/gtf_to_position_file.py your_reference.gtf your_gen_pos.txt
+
+# You can change what gtf attribute key is used, here transcript_id is used.
+python ./src/gtf_to_position_file.py --attribute_name transcript_id your_reference.gtf your_gen_pos.txt
 ```
 (This command should work in both Python 2.X and 3.X environments).
 
