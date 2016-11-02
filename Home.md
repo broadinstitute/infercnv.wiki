@@ -1,13 +1,15 @@
-## Quick Start
-To use clone the git hub repo:
+## Quick Start (Mac/*NIX)
+In a terminal use git to clone the git hub repo:
 
 ```
 git clone https://github.com/broadinstitute/inferCNV.git
 ```
 
-and then move into the inferCNV folder and call the following function: 
+and then move into the inferCNV folder and call the following function (MAC/*nix): 
 
 ```
+cd inferCNV   
+
 ./R/inferCNV.R \
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
@@ -18,7 +20,19 @@ and then move into the inferCNV folder and call the following function:
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
-This will run the test example data and should produce the below figure given a successful install.
+This will run the test example data and should produce the figure at the bottom of this page.
+
+## Quick Start (Windows)
+Download the git repo using Git for windows (and the above clone command) or the download button.
+If using the download button, extract the folder from the zipped archive by double-clicking on it.
+
+In the DOS command prompt move into the extracted folder using the "dir" command listing your location and the "cd" command for moving into folders. Once inside the extracted inferCNV folder run the example with the following command.
+
+```
+"C:\Program Files\R\R-3.1.0\bin\Rscript.exe" .\R\inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf quickstart.pdf --ref example\example_refs.txt --vis_bound_threshold " -1,1" example\example_expression.txt example\example_genomic_positions.txt
+```
+
+This will run the test example data and should produce the figure at the bottom of this page.
 
 ## Requirements
 - Python (2.X or 3.X)
@@ -40,3 +54,8 @@ Please use the following citation:
 This methodology was also used in:
 
 [Tirosh I et al.Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016 Apr 8;352(6282):189-96](http://www.ncbi.nlm.nih.gov/pubmed/27124452)
+
+## Demo Example Figure
+
+The following figure should be produced by the Quick Start instructions.
+![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
