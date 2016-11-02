@@ -26,10 +26,10 @@ This will run the test example data and should produce the figure at the bottom 
 Download the git repo using Git for windows (and the above clone command) or the download button.
 If using the download button, extract the folder from the zipped archive by double-clicking on it.
 
-In the DOS command prompt move into the extracted folder using the "dir" command listing your location and the "cd" command for moving into folders. Once inside the extracted inferCNV folder run the example with the following command.
+In the DOS command prompt move into the extracted folder using the "dir" command listing your location and the "cd" command for moving into folders. Once inside the extracted inferCNV folder run the example with the following command. This command assumes R 3.2.1 is installed and being used.
 
 ```
-"C:\Program Files\R\R-3.1.0\bin\Rscript.exe" .\R\inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf quickstart.pdf --ref example\example_refs.txt --vis_bound_threshold " -1,1" example\example_expression.txt example\example_genomic_positions.txt
+"C:\Program Files\R\R-3.2.1\bin\Rscript.exe" .\R\inferCNV.R --ref_groups "1:235,236:280" --cutoff 4.5 --noise_filter 0.3 --pdf quickstart.pdf --ref example\example_refs.txt --vis_bound_threshold " -1,1" example\example_expression.txt example\example_genomic_positions.txt
 ```
 
 This will run the test example data and should produce the figure at the bottom of this page.
