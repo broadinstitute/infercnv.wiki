@@ -1,3 +1,6 @@
+## TrinityCTAT
+This tool is a part of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
+
 ## Quick Start (Mac/*NIX)
 In a terminal use git to clone the git hub repo:
 
