@@ -5,7 +5,7 @@ Controls can be used to describe natural variation that is common in control sam
 First we run the quick start example but without an indication that reference cells are included (command below). In the figure below, we can see the program recognized that we did not designate reference cells because the top heat map is missing and all cells are included in the heat map of observations. The heat map gives a clue that there is heterogeneity in cells. In several genomic locations (including Chr1p, Chr6p, and Chr20q) the top section of the observation show relative increases in expression from the average cell, while the lower half shows relative decreases. Offline, with further investigation we find our data has normal populations of cells.
 
 ```
-./R/inferCNV.R \
+./scripts/inferCNV.R \
   --cutoff 4.5 \
   --noise_filter 0.3 \
   --pdf example_no_ref.pdf \
@@ -22,7 +22,7 @@ With knowledge our study contains normal populations, we add the --ref parameter
 As well, we see that there is heterogeneity in the reference cells. References cells in the lower section of the reference heat map show relative decreases from the average reference in Chr1 (middle), Chr6p, and Chr19q. These patterns are also seen in the observation cells and can not be uniquely associated with the observations (given the signal's existence in the reference).
 
 ```
-./R/inferCNV.R \
+./scripts/inferCNV.R \
   --cutoff 4.5 \
   --noise_filter 0.3 \
   --pdf example_one_ref.pdf \
@@ -40,7 +40,7 @@ Our goal is to visualize signal in the observation cells not found in the refere
 With this change we see the reference heat map to be generally devoid of color, indicating background signal has been reasonably removed. Relative decreases from both reference groups in the observation data do still exist in Chr1p, and Chr19q but Chr6p decreases are no longer shown. Chr6p was removed due to observed decreases being the same magnitude as decreases found in the second reference group; Chr19q and Chr6p are decreased more than the references and, even after correction, are seen. Other patterns are also shown in the figure, this tutorial focused on specific features to describe how reference groups work.
 
 ```
-./R/inferCNV.R \
+./scripts/inferCNV.R \
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
