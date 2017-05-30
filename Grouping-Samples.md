@@ -16,7 +16,7 @@ Groups of observation samples can be made automatically with the --obs_groups ar
 Example command and result:
 
 ```
-./R/inferCNV.R \
+./scripts/inferCNV.R \
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
@@ -34,7 +34,7 @@ It may be more affective to cluster the observations only by a specific contig a
 Example command and result:
 
 ```
-./R/inferCNV.R \
+./scripts/inferCNV.R \
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
