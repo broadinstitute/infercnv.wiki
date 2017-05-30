@@ -34,8 +34,7 @@ cd inferCNV
 This will run the test example data and should produce the figure at the bottom of this page.
 
 ## Quick Start (Windows)
-Download the git repo using Git for windows (and the above clone command) or the download button.
-If using the download button, extract the folder from the zipped archive by double-clicking on it.
+Install the library as indicated above.
 
 In the DOS command prompt move into the extracted folder using the "dir" command listing your location and the "cd" command for moving into folders. Once inside the extracted inferCNV folder run the example with the following command. This command assumes R 3.2.1 is installed and being used.
 
