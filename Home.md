@@ -2,7 +2,7 @@
 This tool is a part of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
 
 ## Quick Start (Mac/*NIX)
-If installing using command line, download the infercnv_0.1.tar.gz associated with the release.
+If installing using command line, download the [infercnv_0.1.tar.gz](https://github.com/broadinstitute/inferCNV/releases/download/v0.1/infercnv_0.1.tar.gz) associated with the release.
 Then use the following command on command line.
 
 ```
