@@ -20,7 +20,7 @@ Example command and result:
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
-  --pdf example_auto_obs.pdf \
+  --output_dir example_auto_obs \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
   --obs_groups 20 \
@@ -38,7 +38,7 @@ Example command and result:
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
-  --pdf example_auto_contig_2.pdf \
+  --output_dir example_auto_contig_2 \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
   --obs_groups 20 \
