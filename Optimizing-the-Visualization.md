@@ -1,6 +1,6 @@
 ### How the Visualization is Made and How you can Affect it
 
-Several functionality are available to customize the view on your data. Here they are described in the order that they are applied to your data with mention of the other steps in the analysis for context. You can also get a usage for all available arguments with either of the following commands.
+Several functionalities are available to customize the view on your data. Here they are described in the order that they are applied to your data with mention of the other steps in the analysis for context. You can also get a usage for all available arguments with either of the following commands.
 
 ```
 inferCNV.R -h
@@ -17,7 +17,7 @@ inferCNV.R --help
 # When present this flag turns on the transform. This option does not require a value.
 ```
 
-3 . **--cutoff** : All genes that do not have an average expression of this value in log2((TPM+1)/10) space are removed. The larger the value, the less genes will be used for analysis. It is recommended a cutoff is used unless your data is already pre-filtered. Single-cell RNA-Seq data can have many genes lowly expressed, noisy genes.
+3 . **--cutoff** : All genes that do not have an average expression of this value in log2((TPM+1)/10) space are removed. The larger the value, the less genes will be used for analysis. It is recommended that a cutoff is used unless your data is already pre-filtered. Single-cell RNA-Seq data can have many genes lowly expressed, noisy genes.
 
 **Example :**
 ```
