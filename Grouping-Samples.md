@@ -1,4 +1,4 @@
-## Rational
+## Rationale
 
 When exploring the visualization, often it is interesting to select groups of cells that have certain patterns. We allow the ability to automatically cut references and observations in to groupings. This is done by cutting the dendrogram of the sample clustering at the height that would make the specified number of groups. Additionally, we allow flexibility in how the observations are clustered (either by all genomic regions or by a specific contig; this contig must exist in your genome position file). Manipulating the clustering can generate different dendrograms and result in different groups.
 
