@@ -20,14 +20,14 @@ _(Optional, contains which genes are viewed and their order)_
 
 ### Making a Genomic Position File
 - Some Genomic Position Files have been generated from common references and made available at [TrinityCTAT](https://data.broadinstitute.org/Trinity/CTAT/cnv/).
-- To generate a Genomic Positions file from a GTF file please use the [gtf_to_position_file.py](https://github.com/broadinstitute/inferCNV/tree/master/src) script provided in the src directory.
+- To generate a Genomic Positions file from a GTF file please use the [gtf_to_position_file.py](https://github.com/broadinstitute/inferCNV/tree/master/scripts) script provided in the scripts directory.
 
 ```
 # By Default use gene_id as the name of your feature
-python ./src/gtf_to_position_file.py your_reference.gtf your_gen_pos.txt
+python ./scripts/gtf_to_position_file.py your_reference.gtf your_gen_pos.txt
 
 # You can change what gtf attribute key is used, here transcript_id is used.
-python ./src/gtf_to_position_file.py --attribute_name transcript_id your_reference.gtf your_gen_pos.txt
+python ./scripts/gtf_to_position_file.py --attribute_name transcript_id your_reference.gtf your_gen_pos.txt
 ```
 (This command should work in both Python 2.X and 3.X environments).
 
@@ -48,7 +48,6 @@ Please let us know if there are other files that would be helpful as you explore
 ### expression_pre_vis_transform.txt
 
 This is the expression matrix after all data manipulation except the last transform for data visualization. The last step of preparing data for visualization allows one to bound measurements (using the --vis_bound_threshold argument). Although helpful in making visualization more vivid in the presence of outliers, this may not be as appropriate for additional analysis. The matrix before this bounding is given here.
-
 ### observations.txt
 
 All observations and associated measurements as shown in the visualization.
