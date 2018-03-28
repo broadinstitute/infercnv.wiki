@@ -22,6 +22,7 @@ and then move into the inferCNV folder and call the following function (MAC/*nix
 cd inferCNV   
 
 ./scripts/inferCNV.R \
+  --delim " " \
   --ref_groups "1:235,236:280" \
   --cutoff 4.5 \
   --noise_filter 0.3 \
