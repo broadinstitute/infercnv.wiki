@@ -12,7 +12,7 @@ _(REQUIRED, this is the data matrix)_
 
 ### Genomic Position Files
 _(Optional, contains which genes are viewed and their order)_
-- This is a tab delimited file of 4 columns (gene name, contig/chr, start position, stop position).
+- This is a space (" ") delimited file of 4 columns (gene name, contig/chr, start position, stop position).
 - Gene name should match the expression matrix row labels.
 - This is used to order the expression data in genomic order.
 - Contigs/chr will be ordered by first appearance in this file.
