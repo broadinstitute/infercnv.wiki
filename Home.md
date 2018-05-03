@@ -70,3 +70,8 @@ This methodology was also used in:
 
 The following figure should be produced by the Quick Start instructions. This figure shows scRNA-Seq expression of oligodendroglioma with hallmark chr 1p and 19q deletions.
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
+
+## Next steps
+
+Now that you've gotten the example to work, use the menu in the upper right to navigate to the more detailed descriptions and instructions for exploring your own data.
+
