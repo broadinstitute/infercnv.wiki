@@ -5,21 +5,21 @@ InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence 
 InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more about Trinity CTAT please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
 
 ## Quick Start (Mac/*NIX)
-If installing using command line, download the [infercnv_0.1.tar.gz](https://github.com/broadinstitute/inferCNV/releases/download/v0.1/infercnv_0.1.tar.gz) associated with the [release](https://github.com/broadinstitute/inferCNV/releases).
+If installing using command line, download the [latest release of InferCNV](https://github.com/broadinstitute/inferCNV/releases).
 Then use the following command on command line.
 
 ```
-R CMD install infercnv_0.1.tar.gz
+R CMD install infercnv.tar.gz
 ```
 
-If installing in R, use the following command in R.
+If installing from directly within R, you can instead use the following command from within R.
 
 ```
 library("devtools")
 install_github("broadinstitute/inferCNV")
 ```
 
-and then move into the inferCNV folder and call the following function (MAC/*nix): 
+and then move into the inferCNV folder and call the following function: 
 
 ```
 cd inferCNV   
@@ -33,17 +33,6 @@ cd inferCNV
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
   example/example_expression.txt example/example_genomic_positions.txt
-```
-
-This will run the test example data and should produce the figure at the bottom of this page.
-
-## Quick Start (Windows)
-Install the library as indicated above.
-
-In the DOS command prompt move into the extracted folder using the "dir" command listing your location and the "cd" command for moving into folders. Once inside the extracted inferCNV folder run the example with the following command. This command assumes R 3.2.1 is installed and being used.
-
-```
-"C:\Program Files\R\R-3.2.1\bin\Rscript.exe" .\scripts\inferCNV.R --ref_groups "1:235,236:280" --delim " " --cutoff 4.5 --noise_filter 0.3 --output_dir quickstart --ref example\example_refs.txt --vis_bound_threshold " -1,1" example\example_expression.txt example\example_genomic_positions.txt
 ```
 
 This will run the test example data and should produce the figure at the bottom of this page.
@@ -67,7 +56,9 @@ Please use the following citation:
 
 This methodology was also used in:
 
-[Tirosh I et al.Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016 Apr 8;352(6282):189-96](http://www.ncbi.nlm.nih.gov/pubmed/27124452)
+[Tirosh I et al. Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016 Apr 8;352(6282):189-96](http://www.ncbi.nlm.nih.gov/pubmed/27124452)
+
+[Tirosh I et al.  Single-cell RNA-seq supports a developmental hierarchy in human oligodendroglioma. Nature. 2016 Nov 10;539(7628):309-313. doi:10.1038/nature20123. Epub 2016 Nov 2. PubMed PMID: 27806376; PubMed Central PMCID: PMC5465819.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5465819/)
 
 ## Demo Example Figure
 
