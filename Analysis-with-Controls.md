@@ -6,10 +6,11 @@ First we run the quick start example but without an indication that reference ce
 
 ```
 ./scripts/inferCNV.R \
-  --cutoff 4.5 \
+  --cutoff 4 \
   --noise_filter 0.3 \
   --output_dir example_no_ref \
   --vis_bound_threshold " -1,1" \
+  --delim " " \
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
@@ -23,11 +24,12 @@ As well, we see that there is heterogeneity in the reference cells. References c
 
 ```
 ./scripts/inferCNV.R \
-  --cutoff 4.5 \
+  --cutoff 4 \
   --noise_filter 0.3 \
   --output_dir example_one_ref \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
+  --delim " " \
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 
@@ -42,11 +44,12 @@ With this change we see the reference heat map to be generally devoid of color, 
 ```
 ./scripts/inferCNV.R \
   --ref_groups "1:235,236:280" \
-  --cutoff 4.5 \
+  --cutoff 4 \
   --noise_filter 0.3 \
   --output_dir example_two_ref \
   --ref example/example_refs.txt \
   --vis_bound_threshold " -1,1" \
+  --delim " " \
   example/example_expression.txt example/example_genomic_positions.txt
 ```
 ![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
