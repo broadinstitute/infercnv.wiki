@@ -6,5 +6,5 @@ The 'sips' utility comes already installed on mac osx.  Try running:
 
 and then open the infercnv.png image file.  
 
-## Lunux
+## Linux
 
