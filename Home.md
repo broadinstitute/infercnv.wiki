@@ -52,7 +52,7 @@ Given fastq files, you will need to first align your sequences to your reference
 ## Citation
 Please use the following citation:
 
-[Anoop P. Patel, Itay Tirosh et al. Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma. Science. 2014 Jun 20: 1396-1401](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4123637/)
+[Anoop P. Patel, Itay Tirosh, et al. Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma. Science. 2014 Jun 20: 1396-1401](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4123637/)
 
 This methodology was also used in:
 
