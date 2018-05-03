@@ -8,3 +8,11 @@ and then open the infercnv.png image file.
 
 ## Linux
 
+On linux, you can use imagemagick as described [here](http://www.ihaveapc.com/2014/10/quickly-convert-pdf-documents-to-images-in-linux-mint/)
+
+    convert infercnv.pdf infercnv.jpg 
+
+and alter resolution with additional parameters, ie.
+
+    convert infercnv.pdf infercnv.jpg -density 200 -quality 90
+
