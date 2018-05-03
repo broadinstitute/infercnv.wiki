@@ -36,7 +36,7 @@ Example command and result:
 ```
 ./scripts/inferCNV.R \
   --ref_groups "1:235,236:280" \
-  --cutoff 4.5 \
+  --cutoff 4 \
   --noise_filter 0.3 \
   --output_dir example_auto_contig_2 \
   --ref example/example_refs.txt \
