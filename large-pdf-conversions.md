@@ -14,5 +14,5 @@ On linux, you can use imagemagick as described [here](http://www.ihaveapc.com/20
 
 and alter resolution with additional parameters, ie.
 
-    convert infercnv.pdf infercnv.jpg -density 200 -quality 90
+    convert -density 200 -quality 90 infercnv.pdf infercnv.jpg 
 
