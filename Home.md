@@ -48,6 +48,8 @@ This tool works off of a matrix of single-cell RNA-Seq expression.
 
 Given fastq files, you will need to first align your sequences to your reference of choice. If your sequences do NOT contain special barcodes (like molecular tags or cell barcodes), a standard splice aligner may be appropriate. If special barcodes do exist, you will need to use an appropriate pipeline that is aware of your library construction. Currently, there is no recommendation for a tool to generate expression from your aligned bams; traditional population based RNA-Seq tools are the current option.
 
+The input matrix should have normalized abundance levels.  For smart-seq protocols, this involves transcript length and sequencing depth normalization such as transcripts-per-million (TPM).  For 3'-end tag counting protocols, the rough equivalent would be counts-per-million.   Since per-cell measurements tend to have thousands of reads rather than millions of reads, it's often useful to instead use values as transcripts-per-100k (TP100k) reads instead of TPM.
+
 
 ## Citation
 Please use the following citation:
