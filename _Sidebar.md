@@ -5,3 +5,4 @@
 5. [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls)
 6. [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
 7. [Large pdf conversions](large-pdf-conversions)
+8. [Using 10x data](infercnv-10x)
