@@ -70,7 +70,7 @@ RNA-seq. Science. 2017 Mar 31;355(6332).PubMed PMID: 28360267; PubMed Central PM
 ## Demo Example Figure
 
 The following figure should be produced by the Quick Start instructions. This figure shows scRNA-Seq expression of oligodendroglioma with hallmark chr 1p and 19q deletions.
-![](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
+![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_infercnv.jpg)
 
 ## Next steps
 
