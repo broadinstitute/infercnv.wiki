@@ -25,14 +25,14 @@ and then move into the inferCNV folder and call the following function:
 cd inferCNV   
 
 ./scripts/inferCNV.R \
-  --delim " " \
-  --ref_groups "1:235,236:280" \
-  --cutoff 4 \
-  --noise_filter 0.3 \
+  --ref_groups "1:50,51:95" \
+  --cutoff 1 \
+  --noise_filter 0.2 \
   --output_dir quickstart \
-  --ref example/example_refs.txt \
+  --ref example/normal_cells.csv \
   --vis_bound_threshold " -1,1" \
-  example/example_expression.txt example/example_genomic_positions.txt
+  example/oligodendroglioma.tp100k.expr.matrix \
+  example/gencode_v19_gene_pos.txt 
 ```
 
 This will run the test example data and should produce the figure at the bottom of this page.
