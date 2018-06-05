@@ -1,6 +1,6 @@
 The resulting quickstart.pdf file from the [quick start](https://github.com/broadinstitute/inferCNV/wiki) should look like the following figure.
 
-![Test Single-Cell CNV Data](https://github.com/broadinstitute/inferCNV/blob/master/example/example.jpg)
+![](https://github.com/broadinstitute/inferCNV/blob/master/example/example_infercnv.jpg)
 
 #### Rows
 The rows of the both heat maps in the visualization are cells.
