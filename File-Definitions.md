@@ -34,10 +34,11 @@ python ./scripts/gtf_to_position_file.py --attribute_name transcript_id your_ref
 
 ### References File
 _(Optional, useful when working with controls/reference files)_
-- This is a simple text file with the names of the cells that should be treated as references or controls.
+- This is a simple table file with the classification of the cells in subgroups that can be defined as references or controls, and for the remaining ones that are observations, used to track how they cluster on the final plot with the second vertical color bar.
 - Cell names should be identical to the cell names in the Expression Matrix.
-- Cell names should be comma delimited and can be on an arbitrary number of lines.
-- [Example References File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/example_refs.txt)
+- Cell name and group name should be tab seperated.
+- There should be one cell per line.
+- [Example References File](https://raw.githubusercontent.com/broadinstitute/inferCNV/master/example/https://github.com/broadinstitute/inferCNV.wiki.git)
 
 ## Output Files
 

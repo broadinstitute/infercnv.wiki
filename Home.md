@@ -25,11 +25,11 @@ and then move into the inferCNV folder and call the following function:
 cd inferCNV   
 
 ./scripts/inferCNV.R \
-  --ref_groups "1:50,51:95" \
+  --ref_groups "Microglia/Macrophage,Oligodendrocytes (non-maligant)" \
   --cutoff 1 \
   --noise_filter 0.2 \
   --output_dir quickstart \
-  --ref example/normal_cells.csv \
+  --ref example/__sampled_cells.annotation.dat \
   --vis_bound_threshold " -1,1" \
   example/oligodendroglioma.tp100k.expr.matrix \
   example/gencode_v19_gene_pos.txt 

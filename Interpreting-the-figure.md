@@ -5,6 +5,7 @@ The resulting quickstart.pdf file from the [quick start](https://github.com/broa
 #### Rows
 The rows of the both heat maps in the visualization are cells.
 The heat maps are separated horizontally between reference and non-reference cells (or observations) with a color bar indicating different contig regions (by color change). The very top heat map is comprised of reference observations ordered by in the order given by the --ref parameter. The lower heat map is contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
+Rows are ordered by the hierachical clustering (using the method specified with --hclust\_method) displayed on the left of the observations heatmap. The dendrogram and the heatmap are separated by two color bars. The first represents the different groups in the hierarchical clustering (number defined with --obs\_groups) while the second represents the different cells annotations present in the input annotation (--ref). 
 
 #### Columns
 The columns of the figure are genes.
