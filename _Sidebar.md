@@ -6,3 +6,4 @@
 6. [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
 7. [Large pdf conversions](large-pdf-conversions)
 8. [Using 10x data](infercnv-10x)
+9. [Next Generation Clustering Heat Map](Next-Generation-Clustered-Heat-Map)
