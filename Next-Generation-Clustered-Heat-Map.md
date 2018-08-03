@@ -12,7 +12,7 @@ devtools::install_github("bmbroom/NGCHMR", ref="stable")
 
 Javascript needs to be enabled and the java application [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) needs to be downloaded. The pathway to ShaidyMapGen.jar is required and can either be passed passed to the argument path_to_shaidyMapGen in inferCNV or set as an environmental variable in .Rprofile or .Renviron as SHAIDYMAPGEN. 
 
-To create a Next Generation Clustered Heat Map, inferCNV should be ran with the --ngch parameter along --path_to_infercnv if the environmental variable SHAIDYMAPGEN is not set. 
+To create a Next Generation Clustered Heat Map, inferCNV should be ran with the --ngchm parameter along --path_to_shaidyMapGen if the environmental variable SHAIDYMAPGEN is not set. 
 
 In order to add linkouts to the genes, the labeling type used to represent the genes in the expression data needs to be passed as the gene_type argument. Possible gene data label types to choose from are specified by [bmbroom/NGCHM-config-biobase](https://github.com/bmbroom/NGCHM-config-biobase). These include: 
 
