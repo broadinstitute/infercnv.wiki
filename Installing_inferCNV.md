@@ -23,7 +23,7 @@ devtools::install_github("bmbroom/NGCHMR", ref="stable")
 
 There are several options for installing inferCNV. Choose whichever you prefer:
 
-### Install inferCNV from the Release tar.gz file
+### Option A: Install inferCNV from the Release tar.gz file
 
 If installing using command line, download the [latest release of InferCNV](https://github.com/broadinstitute/inferCNV/releases).
 Then use the following command on command line.
@@ -32,7 +32,7 @@ Then use the following command on command line.
 R CMD install infercnv.tar.gz
 ```
 
-### Install inferCNV from within R using devtools
+### Option B: Install inferCNV from within R using devtools
 
 If installing from directly within R, you can instead use the following command from within R.
 
@@ -41,7 +41,7 @@ library("devtools")
 install_github("broadinstitute/inferCNV")
 ```
 
-### Install inferCNV by pulling the code using git followed by source installation:
+### Option C: Install inferCNV by pulling the code using git followed by source installation:
 
 Alternatively, you can pull the code from github and install it like so:
 
