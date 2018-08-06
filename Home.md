@@ -6,28 +6,9 @@ InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the u
 
 ## Quick Start
 
-If you do not already have GMD installed, as it was archived in CRAN, you can install it by running the following in R:
+See [Installing inferCNV](Installing_inferCNV) for installation instructions. You have several choices.
 
-```
-packageurl <- "https://cran.r-project.org/src/contrib/Archive/GMD/GMD_0.3.3.tar.gz"
-install.packages(packageurl, repos=NULL, type="source")
-````
-
-If installing using command line, download the [latest release of InferCNV](https://github.com/broadinstitute/inferCNV/releases).
-Then use the following command on command line.
-
-```
-R CMD install infercnv.tar.gz
-```
-
-If installing from directly within R, you can instead use the following command from within R.
-
-```
-library("devtools")
-install_github("broadinstitute/inferCNV")
-```
-
-and then move into the inferCNV folder and call the following function: 
+Then move into the inferCNV folder and call the following function: 
 
 ```
 cd inferCNV   
