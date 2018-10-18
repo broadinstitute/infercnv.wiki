@@ -14,7 +14,7 @@ The rows of the both heat maps correspond to the cells.
 
 The heat maps are separated horizontally between reference and non-reference cells (or observations) with a central color bar indicating different chromsome regions (by color change). The very top heat map is comprised of reference observations. The lower heat map contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
 
-The ordering and grouping of cells is determined by specified clustering algorithm and grouping according to the cell annotations file ([see details](#TODO).
+The ordering and grouping of cells is determined by specified clustering algorithm and grouping according to the cell annotations file ( [see details](TODO) ).
 
 #### Columns
 
@@ -24,7 +24,7 @@ Black vertical lines separate contigs/chromosomes. The horizontal color bar betw
 
 #### Residual expression values
 
-The color intensities of the heatmap correspond to the residual expression values after performing a series of data transformations and effectively subtracting the normal cell expression data from the tumor cell expression data. [Full details are provided [here](#TODO).
+The color intensities of the heatmap correspond to the residual expression values after performing a series of data transformations and effectively subtracting the normal cell expression data from the tumor cell expression data. Full details are provided [here](TODO).
 
 #### Interpretation
 
