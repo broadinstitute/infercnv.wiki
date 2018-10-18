@@ -1,25 +1,31 @@
+# Interpreting the inferCNV figure
+
 The resulting quickstart.pdf file from the [quick start](https://github.com/broadinstitute/inferCNV/wiki) should look like the following figure.
 
 ![infercnv_image](images/infercnv.png)
 
+The expression values for normal cells are plotted in the top heatmap and the tumor cells are plotted in the bottom heatmap, with genes ordered from left to right across the chromosomes.  The normal cell expression data is effectively subtracted from the tumor cell expression data to yield differences, where chromosomal region amplification shows up as blocks of red, and chromsomal region deletions show up as blue blocks.
+
+More precise details are provided below:
+
 #### Rows
-The rows of the both heat maps in the visualization are cells.
-The heat maps are separated horizontally between reference and non-reference cells (or observations) with a color bar indicating different contig regions (by color change). The very top heat map is comprised of reference observations ordered by in the order given by the --ref parameter. The lower heat map is contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
+
+The rows of the both heat maps correspond to the cells.
+
+The heat maps are separated horizontally between reference and non-reference cells (or observations) with a central color bar indicating different chromsome regions (by color change). The very top heat map is comprised of reference observations. The lower heat map contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
+
+The ordering and grouping of cells is determined by specified clustering algorithm and grouping according to the cell annotations file ([see details](#TODO).
 
 #### Columns
-The columns of the figure are genes.
-Genes are separated with black vertical lines as contigs/chromosomes. The horizontal color bar between the two heat maps also indicates contigs/chromosomes by color change. Contigs/chromosomes are defined in and ordered by the Genomic Position File. 
 
-#### Points
-To create the measurements input values are converted to log2(TPM+1) transformed and filtered requiring a minimum average per gene. The remaining raw gene values are then centered and thresholded to reduce outliers. Cells are then ordered by contig and smoothing is performed using a moving average using the cell's centered expression along the genomic coordinates. Ends of the contigs are removed (set to 0; due to being unreliable). This smoothed gene expression is then averaged in the reference observations and removed from the non-reference cells (if no reference is given a global average is used). If a gene measurement is too close to the average, it is set to zero (and is considered noise or existing genomic structure).
+The columns of the figure are genes, ordered by chromosome position.
+
+Black vertical lines separate contigs/chromosomes. The horizontal color bar between the two heat maps also indicates contigs/chromosomes by color change. Contigs/chromosomes are defined in and ordered by the Genomic Position File. 
+
+#### Residual expression values
+
+The color intensities of the heatmap correspond to the residual expression values after performing a series of data transformations and effectively subtracting the normal cell expression data from the tumor cell expression data. [Full details are provided [here](#TODO).
 
 #### Interpretation
-Both heat maps can be used in interpretation and focus on different information.
 
-__Interpreting Observations__
-
-The lower heat map in the quickstart.pdf (shown above) uncovers patterns of expression consistent with genomic order that are not in the reference. One can infer these increases and decreased in expression to be a result of copy number variation. In this example we see deletions of Chr1p and Chr19q which are characteristic of oligodendroglioma.
-
-__Interpreting References__
-
-The upper heat map in the quickstart.pdf (shown above) shows no real pattern and is primarily white. This tells us that the cells (reference and observation) have been treated in such a way the signal in the references has been removed and is not driving patterns in the observations. If columns of variation in the observations also appeared in the references, one could not be sure that signal is specific to the phenotype of the observation cells. Refer to [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls) for a walkthrough on how to use reference (control) samples.
+The normal cells in the top heatmap define baseline expression for genes in normal cells. This baseline distribution of normal gene expression is subtracted from both the normal cells from which was defined as well as the tumor cells.  Afterwards, the normal cell expression heatmap should be largely devoid of signal, with the exception of certain outlier gene expression values in certain cells.  Removing this baseline of normal expression signal from the tumor cells should reveal those chromosomal regions that have significantly more or less expression than the normal cells, highlighting likely amplified or deleted whole chromosomes or large chromosomal regions.
