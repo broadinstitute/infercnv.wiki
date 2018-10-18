@@ -60,7 +60,7 @@ Every gene in the counts matrix to be analyzed should have the corresponding gen
 
 Some Genomic Position Files have been generated from common references and made available at [TrinityCTAT](https://data.broadinstitute.org/Trinity/CTAT/cnv/).
 
-If you need to construct your own custom genomic positions file, see (instructions for creating a genomic position file)[instructions-create-genome-position-file].
+If you need to construct your own custom genomic positions file, see [instructions for creating a genomic position file](instructions-create-genome-position-file).
 
 
 
