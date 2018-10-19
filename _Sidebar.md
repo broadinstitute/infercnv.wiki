@@ -8,3 +8,4 @@
 * [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
 * [Large pdf conversions](large-pdf-conversions)
 * [Using 10x data](infercnv-10x)
+* [Interactively navigating data using the Next Generation Heatmap Viewer](Next-Generation-Clustered-Heat-Map)
