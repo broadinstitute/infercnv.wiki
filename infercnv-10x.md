@@ -20,5 +20,7 @@ write.table(round(counts_matrix, digits=3), file='sc.10x.counts.matrix', quote=F
                                                                                            
 ```
 
-Now, the 'cp100k.log2.matrix' is ready for use with InferCNV.
+>Note, if the regular tab-delimited data matrix file is going to be too large, you could save the matrix as a sparse Matrix object, and use this sparse Matrix object as input to inferCNV.  (documentation forthcoming)
+
+Now, the data is ready for use with InferCNV.
 
