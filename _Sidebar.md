@@ -1,4 +1,4 @@
-* [Quick Start](https://github.com/broadinstitute/inferCNV/wiki)
+* [Quick Start](https://github.com/broadinstitute/inferCNV/wiki#quick_start)
 * [Interpreting the Figure](https://github.com/broadinstitute/inferCNV/wiki/Interpreting-the-figure)
 * [Inputs to InferCNV](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
 * [Running InferCNV](Running-InferCNV)
