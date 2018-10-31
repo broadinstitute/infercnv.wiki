@@ -14,7 +14,7 @@ infercnv_obj = CreateInfercnvObject(raw_counts_matrix="singleCell.counts.matrix"
                                     gene_order_file="gene_ordering_file.txt",
                                     ref_group_names=c("normal"))
 ```
-where the ref_group_names parameter is set to the various normal-cell type (non-tumor) as defined in the cellAnnotations.txt file.  See[File-Definitions](File-Definitions) for more details here.
+where the ref_group_names parameter is set to the various normal-cell type (non-tumor) as defined in the cellAnnotations.txt file.  See [File-Definitions](File-Definitions) for more details here.
 
 After creating the infercnv_obj, you can then run the standard infercnv procedure via the built-in 'infercnv::run()' method like so:
 
