@@ -44,3 +44,8 @@ The general infercnv workflow as performed via the above infercnv::run() method 
 <img src="images/InferCNV_procedure.png" />
 
 This process can be executed step-by-step as outlined in this Rmd: <a href="http://rpubs.com/bman/431914">example.html</a>
+
+
+# Interactive Data Exploration
+
+To interactively explore the inferCNV heatmap, see our [documentation here](https://github.com/broadinstitute/inferCNV/wiki/Next-Generation-Clustered-Heat-Map).
