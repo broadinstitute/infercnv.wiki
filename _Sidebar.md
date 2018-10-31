@@ -5,7 +5,6 @@
 * [Outputs from InferCNV](Output-Files)
 * [More inferCNV example data sets](Additional-InferCNV-Examples)
 * [Optimizing the Visualization](https://github.com/broadinstitute/inferCNV/wiki/Optimizing-the-Visualization)
-* [Analysis with Controls](https://github.com/broadinstitute/inferCNV/wiki/Analysis-with-Controls)
 * [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
 * [Large pdf conversions](large-pdf-conversions)
 * [Using 10x data](infercnv-10x)
