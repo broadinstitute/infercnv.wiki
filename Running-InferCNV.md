@@ -41,6 +41,6 @@ If 'include.spike' is enabled, infercnv will artificially inject a spike-in with
 
 The general infercnv workflow as performed via the above infercnv::run() method operates as follows:
 
-
+<img src="images/InferCNV_procedure.png" />
 
 This process can be executed step-by-step as outlined in this Rmd: <a href="http://rpubs.com/bman/infercnvExampleOct222018">example.html</a>
