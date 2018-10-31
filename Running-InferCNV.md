@@ -1,6 +1,8 @@
 # Running InferCNV
 
-Running InferCNV involves at the very least two key steps:
+InferCNV can be run via a simple 2-step protocol, or can be run step-by-step with customization for more exploratory purposes.
+
+## InferCNV 2-step execution:
 
 Creating an InferCNV object based on your three required inputs: the read count matrix, cell type annotations, and the gene ordering file:
 
@@ -35,4 +37,10 @@ The 'cluster_by_groups' setting indicates to perform separate clustering for the
 If 'include.spike' is enabled, infercnv will artificially inject a spike-in with defined gain/loss thresholds based on the normal cells.  These spiked-in data will be tracked throughout the various infercnv data manipulations, and finally used to scale the data to complete loss (0x) to a gain of 2x. The spiked-in data is then removed before generating the final outputs.
 
 
-Example of step-by-step at <a href="http://rpubs.com/bman/infercnvExampleOct222018">example.html</a>
+## InferCNV step-by-step exploratory execution:
+
+The general infercnv workflow as performed via the above infercnv::run() method operates as follows:
+
+
+
+This process can be executed step-by-step as outlined in this Rmd: <a href="http://rpubs.com/bman/infercnvExampleOct222018">example.html</a>
