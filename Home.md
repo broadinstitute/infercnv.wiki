@@ -32,7 +32,7 @@ inferCNV requires:
 * an annotations file which indicates which cells are tumor vs. normal.
 * a gene/chromosome positions file
 
-See the above example to explore the example inputs provided.  These required inputs are described in more detail below.
+See the above example to explore the example inputs provided.  These required inputs are described in more detail [here](File-Definitions).
 
 
 ## Citation
