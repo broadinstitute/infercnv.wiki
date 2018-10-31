@@ -4,6 +4,7 @@ InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence 
 
 InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more about Trinity CTAT please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
 
+<a name='quick_start'></a>
 ## Quick Start
 
 See [Installing inferCNV](Installing_inferCNV) for installation instructions. You have several choices.
