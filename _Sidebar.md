@@ -5,7 +5,5 @@
 * [Outputs from InferCNV](Output-Files)
 * [More inferCNV example data sets](Additional-InferCNV-Examples)
 * [Optimizing the Visualization](https://github.com/broadinstitute/inferCNV/wiki/Optimizing-the-Visualization)
-* [Grouping Samples](https://github.com/broadinstitute/inferCNV/wiki/Grouping-Samples)
-* [Large pdf conversions](large-pdf-conversions)
 * [Using 10x data](infercnv-10x)
 * [Interactively navigating data using the Next Generation Heatmap Viewer](Next-Generation-Clustered-Heat-Map)
