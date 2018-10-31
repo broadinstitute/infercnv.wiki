@@ -20,7 +20,7 @@ The format might look like so:
 | ...   |     ...      |    ...       |   ...        |   ...        |   ...       | ...   |
 
 
-The matrix can be provided as a tab-delimited file.  (note, sparse matrices now supported ADD_DOC)
+The matrix can be provided as a tab-delimited file.  (note, sparse matrices are also supported - see [Running-InferCNV](Running-InferCNV))
 
 
 ### Sample annotation file
