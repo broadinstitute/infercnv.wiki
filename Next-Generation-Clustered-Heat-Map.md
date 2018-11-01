@@ -51,7 +51,7 @@ The NG-CHM heat map file is viewable using the [Standalone NG-CHM Viewer](http:/
 
 ![](images/Infercnv_zoom_scan.gif "Zooming and scanning heat map")
 
-![](images/Infercnv_linkouts.gif "Selecting and viewing linkouts")
+![](images/infercnv_linkouts.gif "Selecting and viewing linkouts")
 
 The top right of the viewer consists of options to save or edit the interactive heat map. Heat Map Properties menu (J) gives basic information about the heat map, as well as the ability to edit heat map properties. Heat map colors and associated threshold can be changed, as well as removing or adjust the size of covariate bars. These changes can be saved to the _infercnv.ngchm_ file by clicking the Save Heat Map Changes button (I). A snapshot of the interactive heat map can be saved as a pdf file using the PDF Generation Menu (H). The NgChm help button (K) opens a help page that provides more detailed information about how to use the Standalone NG-CHM Heat Map Viewer. Additional information and instructions can also be found by visit the [NG-CHM Overview](http://bioinformatics.mdanderson.org/main/NG-CHM-V2:Overview) page at MD Anderson Department of Bioinformatics and Computational Biology. 
 
