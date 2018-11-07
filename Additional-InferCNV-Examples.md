@@ -7,7 +7,7 @@ primary glioblastoma. Science. 2014 Jun 20;344(6190):1396-401](https://portals.b
 
 * [Oligodendroglioma](https://github.com/broadinstitute/inferCNV_examples/tree/master/oligodendroglioma) derived from: [Single-cell RNA-seq supports a developmental hierarchy in human oligodendroglioma Nature, November 2016](https://portals.broadinstitute.org/single_cell/study/oligodendroglioma-intra-tumor-heterogeneity)
 
->Note, a small oligodendroglioma data set is included as the example data in infercnv.
+>Note, a small oligodendroglioma data set is included as the example data in the [infercnv software](https://github.com/broadinstitute/inferCNV).
 
 
 * [Pediatric midline gliomas](https://github.com/broadinstitute/inferCNV_examples/tree/master/pediatric_midline_gliomas) derived from: [Developmental and oncogenic programs in H3K27M gliomas
