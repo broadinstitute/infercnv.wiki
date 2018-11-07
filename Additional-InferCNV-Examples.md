@@ -12,3 +12,6 @@ primary glioblastoma. Science. 2014 Jun 20;344(6190):1396-401](https://portals.b
 
 * [Pediatric midline gliomas](https://github.com/broadinstitute/inferCNV_examples/tree/master/pediatric_midline_gliomas) derived from: [Developmental and oncogenic programs in H3K27M gliomas
 dissected by single-cell RNA-seq. Science. 2018](https://portals.broadinstitute.org/single_cell/study/single-cell-analysis-in-pediatric-midline-gliomas-with-histone-h3k27m-mutation)
+
+
+See the corresponding run.R example scripts provided, and the expected output infercnv heatmaps provided as png files.
