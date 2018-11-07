@@ -1,8 +1,14 @@
 Additional InferCNV examples can be found as indicated below:
 
+* [Glioblastoma](https://github.com/broadinstitute/inferCNV_examples/tree/master/glioblastoma) derived from: [Single-cell RNA-seq highlights intratumoral heterogeneity in
+primary glioblastoma. Science. 2014 Jun 20;344(6190):1396-401](https://portals.broadinstitute.org/single_cell/study/glioblastoma-intra-tumor-heterogeneity)
+
 * [Melanoma](https://github.com/broadinstitute/inferCNV_examples/tree/master/melanoma) derived from: [Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016](https://portals.broadinstitute.org/single_cell/study/melanoma-intra-tumor-heterogeneity)
 
 * [Oligodendroglioma](https://github.com/broadinstitute/inferCNV_examples/tree/master/oligodendroglioma) derived from: [Single-cell RNA-seq supports a developmental hierarchy in human oligodendroglioma Nature, November 2016](https://portals.broadinstitute.org/single_cell/study/oligodendroglioma-intra-tumor-heterogeneity)
+
+>Note, a small oligodendroglioma data set is included as the example data in infercnv.
+
 
 * [Pediatric midline gliomas](https://github.com/broadinstitute/inferCNV_examples/tree/master/pediatric_midline_gliomas) derived from: [Developmental and oncogenic programs in H3K27M gliomas
 dissected by single-cell RNA-seq. Science. 2018](https://portals.broadinstitute.org/single_cell/study/single-cell-analysis-in-pediatric-midline-gliomas-with-histone-h3k27m-mutation)
