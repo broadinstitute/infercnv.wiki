@@ -60,3 +60,9 @@ The following figure should be produced by the Quick Start instructions. This fi
 
 Now that you've gotten the example to work, use the menu in the upper right to navigate to the more detailed descriptions and instructions for exploring your own data.
 
+
+## Questions, comments, etc?  Contact us
+
+Please connect with us on our Trinity-CTAT forum at <https://groups.google.com/forum/#!topic/trinity_ctat_users>
+
+
