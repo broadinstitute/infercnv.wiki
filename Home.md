@@ -63,6 +63,5 @@ Now that you've gotten the example to work, use the menu in the upper right to n
 
 ## Questions, comments, etc?  Contact us
 
-Please connect with us on our Trinity-CTAT forum at <https://groups.google.com/forum/#!topic/trinity_ctat_users>
-
+Please connect with us on our Trinity-CTAT forum at <https://groups.google.com/forum/#!forum/trinity_ctat_users>
 
