@@ -3,7 +3,7 @@ Additional InferCNV examples can be found as indicated below:
 * [Glioblastoma](https://github.com/broadinstitute/inferCNV_examples/tree/master/glioblastoma) derived from: [Single-cell RNA-seq highlights intratumoral heterogeneity in
 primary glioblastoma. Science. 2014 Jun 20;344(6190):1396-401](https://portals.broadinstitute.org/single_cell/study/glioblastoma-intra-tumor-heterogeneity)
 
-<img src="images/glioblastoma.infercnv.png" width=350 />
+<img src="images/glioblastoma.infercnv.png" width=450 />
 
 
 * [Melanoma](https://github.com/broadinstitute/inferCNV_examples/tree/master/melanoma) derived from: [Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016](https://portals.broadinstitute.org/single_cell/study/melanoma-intra-tumor-heterogeneity)
