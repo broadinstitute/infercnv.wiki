@@ -5,6 +5,7 @@ primary glioblastoma. Science. 2014 Jun 20;344(6190):1396-401](https://portals.b
 
 <img src="images/glioblastoma.infercnv.png" width=450 />
 
+>In the glioblastoma data set, GTEx brain samples were used as the background signal. For the others, normal single cells were used as background.
 
 * [Melanoma](https://github.com/broadinstitute/inferCNV_examples/tree/master/melanoma) derived from: [Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016](https://portals.broadinstitute.org/single_cell/study/melanoma-intra-tumor-heterogeneity)
 
