@@ -1,6 +1,6 @@
 ## InferCNV: Inferring copy number variation from tumor single cell RNA-Seq data
 
-<img src="images/infercnv.logo.png" width=400 />
+<img src="images/infercnv.logo.png" width=600 />
 
 InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence for large-scale chromosomal copy number variations, such as gains or deletions of entire chromosomes or large segments of chromosomes.  This is done by exploring expression intensity of genes across positions of the genome in comparison to a set of reference 'normal' cells.  A heatmap is generated illustrating the relative expression intensities across each chromosome, and it often becomes readily apparent as to which regions of the genome are over-abundant or less-abundant as compared to normal cells.
 
