@@ -32,9 +32,10 @@ In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http:
 
 ## Running
 
-To create a Next Generation Clustered Heat Map, inferCNV should be ran with the function `ngchm()`. 
+To create a Next Generation Clustered Heat Map, inferCNV should be ran with the function `ngchm()`. The NGCHM library should also be loaded. 
 
 ```R
+library(NGCHM)
 ngchm(infercnv_obj          = Object created by inferCNV,
        out_dir              = Directory to output the heat map file,
        path_to_shaidyMapGen = Pathway to the java application ShaidyMapGen.jar
