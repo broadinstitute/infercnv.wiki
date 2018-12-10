@@ -25,7 +25,7 @@ Additional R packages necessary to create the heatmap include **ape** and **Rcol
 In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http://bioinformatics.mdanderson.org/Software/NG-CHM/NGCHM-Viewer.zip) needs to be downloaded. The provided link downloads a _.zip_ file that contains the viewer and folders essential for the viewer to function. 
 
 ## Requirements
-* Javascript, [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
+* Javascript 1.8, [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
 * [Standalone NG-CHM Viewer](http://bioinformatics.mdanderson.org/Software/NG-CHM/NGCHM-Viewer.zip)
 * R (Tested on R-3.5.1)
 * R libraries required include: NGCHM, tsvio, inferCNV, and RcolorBrewer
