@@ -22,11 +22,11 @@ Additional R packages necessary to create the heatmap include **ape** and **Rcol
 
 **Javascript** needs to be enabled and the java application [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) needs to be downloaded. The pathway to **ShaidyMapGen.jar** is required and can either be passed passed to the argument path_to_shaidyMapGen in inferCNV or set as an environmental variable in .Rprofile or .Renviron as **SHAIDYMAPGEN**. 
 
-In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http://bioinformatics.mdanderson.org/Software/NG-CHM/NGCHM-Viewer.zip) needs to be downloaded. The provided link downloads a _.zip_ file that contains the viewer and folders essential for the viewer to function. 
+In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html) can be accessed through the following link.
 
 ## Requirements
 * Javascript 1.8, [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
-* [Standalone NG-CHM Viewer](http://bioinformatics.mdanderson.org/Software/NG-CHM/NGCHM-Viewer.zip)
+* [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html)
 * R (Tested on R-3.5.1)
 * R libraries required include: NGCHM, tsvio, inferCNV, and RcolorBrewer
 
@@ -46,7 +46,7 @@ Running this function returns the heat map file as  _infercnv.ngchm_.
 
 ### Viewing heat map
 
-The NG-CHM heat map file is viewable using the [Standalone NG-CHM Viewer](http://bioinformatics.mdanderson.org/Software/NG-CHM/NGCHM-Viewer.zip). Once downloaded, the Standalone NG-CHM Viewer can be opened by click on _chm.html_ inside the folder. From the standalone viewer, the _infercnv.ngchm_ file can be uploaded by clicking on the Choose File button (A) in the top left of the viewer. Once opened, the heat map should appear. The left side of the screen is the Summary Panel which shows the entire heat map. The right side is the Detail Panel which is a zoomed in portion of the heatmap. The green outlined square on the Summary Panel represents what is being viewed on the Detail Panel. Navigational tools are located at the top of the viewer, allowing users to zoom in (B) and out (C), as well as change between a normal (D), horizontal (E), or vertical (F) perspectives. Genes and cell lines can be selected by clicking on their row and column labels, either individually or as groups. Genes and cell lines can also be selected by searching for them in the search box (G). Left clicking selected genes will provide followlinks for additional information on the selected elements.
+The NG-CHM heat map file is viewable using the [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html). From the standalone viewer, the _infercnv.ngchm_ file can be uploaded by clicking on the Choose File button (A) in the top left of the viewer. Once opened, the heat map should appear. The left side of the screen is the Summary Panel which shows the entire heat map. The right side is the Detail Panel which is a zoomed in portion of the heatmap. The green outlined square on the Summary Panel represents what is being viewed on the Detail Panel. Navigational tools are located at the top of the viewer, allowing users to zoom in (B) and out (C), as well as change between a normal (D), horizontal (E), or vertical (F) perspectives. Genes and cell lines can be selected by clicking on their row and column labels, either individually or as groups. Genes and cell lines can also be selected by searching for them in the search box (G). Left clicking selected genes will provide followlinks for additional information on the selected elements.
 
 ![](images/tool_bar.png "Standalone Viewer Tool Bar")
 
