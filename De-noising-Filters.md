@@ -9,6 +9,8 @@ The residual normal signal is derived from the preliminary inferCNV object, whic
 
 ## Filtering using defined thresholds: 
 
+A specific threshold deviation from the mean can be set using the 'noise_filter' attribute, as shown below:
+
 ``` R
 infercnv_obj = infercnv::run(infercnv_obj,
                              cutoff=1, # cutoff=1 works well for Smart-seq2, and cutoff=0.1 works well for 10x Genomics
@@ -21,6 +23,6 @@ infercnv_obj = infercnv::run(infercnv_obj,
 
 ```
 
-<img src="denoise_hard_filter.png" >
+<img src="images/denoise_hard_filter.png" >
 
 
