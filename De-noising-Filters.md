@@ -4,7 +4,7 @@ These de-noising filter options are available for manipulating the residual expr
 
 The residual normal signal is derived from the preliminary inferCNV object, which has been smoothed, centered, and the mean of the normal (reference) cells subtracted:
 
-<img src="images/denoise_filtering_methods_top.png">
+<img src="images/denoise_filtering_methods_top.png" />
 
 
 ## Filtering using defined thresholds: 
@@ -23,6 +23,6 @@ infercnv_obj = infercnv::run(infercnv_obj,
 
 ```
 
-<img src="images/denoise_hard_filter.png" >
+<img src="images/denoise_hard_filter.png" />
 
 
