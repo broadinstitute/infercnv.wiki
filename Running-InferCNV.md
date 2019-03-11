@@ -29,7 +29,8 @@ infercnv_obj = infercnv::run(infercnv_obj,
                              cutoff=1,  # use 1 for smart-seq, 0.1 for 10x-genomics
                              out_dir="output_dir",  # dir is auto-created for storing outputs
                              cluster_by_groups=T,   # cluster
-                             denoise=T
+                             denoise=T,
+                             HMM=T
                              )
 ```
 
