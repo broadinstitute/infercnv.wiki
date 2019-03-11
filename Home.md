@@ -4,6 +4,8 @@
 
 InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence for large-scale chromosomal copy number variations, such as gains or deletions of entire chromosomes or large segments of chromosomes.  This is done by exploring expression intensity of genes across positions of the genome in comparison to a set of reference 'normal' cells.  A heatmap is generated illustrating the relative expression intensities across each chromosome, and it often becomes readily apparent as to which regions of the genome are over-abundant or less-abundant as compared to normal cells.
 
+InferCNV provides access to several residual expression filters to explore minimizing noise and further revealing the signal supporting CNV.  Additionally, inferCNV includes methods to predict CNV regions an 
+
 InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more about Trinity CTAT please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
 
 <a name='quick_start'></a>
@@ -23,7 +25,7 @@ Rscript ./run.R
 This will run inferCNV on test example data and should produce the figure at the bottom of this page.
 
 ## Software Requirements
-- Python (2.X or 3.X)
+- Python
 - R (tested in R version 3.5.1 (2018-07-02) -- "Feather Spray")
 - R libraries required include: RColorBrewer, gplots, futile.logger, stats, utils, methods, ape, Matrix, Seurat, binhf, fastcluster
 
