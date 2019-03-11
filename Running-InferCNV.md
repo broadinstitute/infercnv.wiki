@@ -48,9 +48,9 @@ The general infercnv workflow as performed via the above infercnv::run() method 
 <img src="images/InferCNV_procedure.png" />
 
 
-Setting run(denoise=TRUE) enables the de-noising procedure.  Several [de-noising filters](De-noising Filters) are available for exploration.
+Setting run(denoise=TRUE) enables the de-noising procedure.  Several [de-noising filters](De-noising-Filters) are available for exploration.
 
-Setting run(HMM=TRUE) enables the CNV predictions.  There are multiple [inferCNV HMM prediction methods](inferCNV HMM-based CNV Prediction Methods available to explore as well.
+Setting run(HMM=TRUE) enables the CNV predictions.  There are multiple [inferCNV HMM prediction methods](inferCNV-HMM-based-CNV-Prediction-Methods) available to explore as well.
 
 
 # Interactive Data Exploration
