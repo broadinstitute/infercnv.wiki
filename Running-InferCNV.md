@@ -16,6 +16,11 @@ infercnv_obj = CreateInfercnvObject(raw_counts_matrix="singleCell.counts.matrix"
 ```
 where the ref_group_names parameter is set to the various normal-cell type (non-tumor) as defined in the cellAnnotations.txt file.  See [File-Definitions](File-Definitions) for more details here.
 
+>Note, if you do not have reference cells, you can set ref_group_names=NULL, in which case the average signal across all cells will be used to define the baseline.  This can work well when there are sufficient differences among the cells included (ie. they do not all show a chromosomal deletion at the same place).
+
+>Note, inferCNV expects that you've already filtered out low quality cells.  If you need to further impose minimum/maximum read counts per cell, you can include an additional filter, such as:      min_max_counts_per_cell=c(1e5,1e6) 
+
+
 After creating the infercnv_obj, you can then run the standard infercnv procedure via the built-in 'infercnv::run()' method like so:
 
 ```
@@ -24,7 +29,7 @@ infercnv_obj = infercnv::run(infercnv_obj,
                              cutoff=1,  # use 1 for smart-seq, 0.1 for 10x-genomics
                              out_dir="output_dir",  # dir is auto-created for storing outputs
                              cluster_by_groups=T,   # cluster
-                             include.spike=T
+                             denoise=T
                              )
 ```
 
