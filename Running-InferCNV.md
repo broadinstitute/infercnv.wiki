@@ -39,8 +39,6 @@ The out_dir is given an output directory name. If the directory doesn't exist, i
 
 The 'cluster_by_groups' setting indicates to perform separate clustering for the tumor cells according to the patient type, as defined in the cell annotations file.
 
-If 'include.spike' is enabled, infercnv will artificially inject a spike-in with defined gain/loss thresholds based on the normal cells.  These spiked-in data will be tracked throughout the various infercnv data manipulations, and finally used to scale the data to complete loss (0x) to a gain of 2x. The spiked-in data is then removed before generating the final outputs.
-
 
 ## InferCNV step-by-step exploratory execution:
 
