@@ -2,7 +2,7 @@
 
 Below provides an example of how you might generate a counts matrix for use with inferCNV, starting with 10x data.
 
-Here, we'll use [Seurat](https://satijalab.org/seurat/) for converting 10x count data to a CP100k matrix.
+Here, we'll use [Seurat](https://satijalab.org/seurat/) for converting 10x count data to a compatible matrix format.
 
 ```
 library(Seurat)                                                                                           
