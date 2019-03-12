@@ -48,9 +48,31 @@ The general infercnv workflow as performed via the above infercnv::run() method 
 <img src="images/InferCNV_procedure.png" />
 
 
-Setting run(denoise=TRUE) enables the de-noising procedure.  Several [de-noising filters](De-noising-Filters) are available for exploration.
+>Setting run(denoise=TRUE) enables the de-noising procedure.  Several [de-noising filters](De-noising-Filters) are available for exploration.
 
-Setting run(HMM=TRUE) enables the CNV predictions.  There are multiple [inferCNV HMM prediction methods](inferCNV-HMM-based-CNV-Prediction-Methods) available to explore as well.
+>Setting run(HMM=TRUE) enables the CNV predictions.  There are multiple [inferCNV HMM prediction methods](inferCNV-HMM-based-CNV-Prediction-Methods) available to explore as well.
+
+The detailed steps of the inferCNV algorithm involve the following:
+
+- filtering genes: those genes found expressed in fewer than 'min_cells_per_gene' are removed from the counts matrix.
+
+- normalization for sequencing depth (total sum normalization):  read counts per cell are scaled to sum to the median total read count across cells. Instead of a metric such as counts per million (cpm), values are counts per median sum. 
+
+- log transformation: individual matrix values (x) are transformed to log(x+1)
+
+- center by normal gene expression: the mean value for each gene across normal (reference) cells is subtracted from all cells for corresponding genes.  Since this subtraction is performed in log space, this is effectively resulting in log-fold-change values relative to the mean of the normal cells.
+
+- thresholding dynamic range for log-fold-change values.  Any values with abs(log(x+1)) exceeding 'max_centered_threshold' (default=3) are capped at that value.
+
+- chromosome-level smoothing: for each cell, genes ordered along each chromosome have expression intensities smoothed using a weighted running average. By default, this is a window of 101 genes with a pyramidinal weighting scheme.
+
+- centering cells:  each cell is centered with its median expression intensity at zero under the assumption that most genes are not in CNV regions.
+
+- adjustment relative to normal cells:  The mean of the normals is once again subtracted from the tumor cells. This further compensates for differences that accrued after the smoothing process.
+
+- the log transformation is reverted.  This makes the evidence for amplification or deletion more symmetrical around the mean.  (note, with loss or gain of one copy, corresponding values 0.5 and 1.5 are not symmetrical in log space.  Instead, 0.5 and 2 are symmetrical in log space.  Hence, we invert the log transformation to better reflect symmetry in gains and losses).
+
+The above generates the 'preliminary infercnv object'.  The most obvious signal supporting CNVs is generally apparent in this representation.  [Additional filtering](De-noising-Filters) can be applied as a way of improving the signal to noise ratio.  Also, CNV regions can be predicted using HMMs.
 
 
 # Interactive Data Exploration
