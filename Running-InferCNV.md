@@ -72,7 +72,7 @@ The detailed steps of the inferCNV algorithm involve the following:
 
 - the log transformation is reverted.  This makes the evidence for amplification or deletion more symmetrical around the mean.  (note, with loss or gain of one copy, corresponding values 0.5 and 1.5 are not symmetrical in log space.  Instead, 0.5 and 2 are symmetrical in log space.  Hence, we invert the log transformation to better reflect symmetry in gains and losses).
 
-The above generates the 'preliminary infercnv object'.  The most obvious signal supporting CNVs is generally apparent in this representation.  [Additional filtering](De-noising-Filters) can be applied as a way of improving the signal to noise ratio.  Also, CNV regions can be predicted using HMMs.
+The above generates the 'preliminary infercnv object'.  The most obvious signal supporting CNVs is generally apparent in this representation.  [Additional filtering](De-noising-Filters) can be applied as a way of improving the signal to noise ratio.  Also, CNV regions can be [predicted using HMMs](inferCNV-HMM-based-CNV-Prediction-Methods).
 
 
 # Interactive Data Exploration
