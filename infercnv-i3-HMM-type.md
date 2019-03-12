@@ -14,6 +14,16 @@ The HMM state emissions do not directly reflect emission probabilities from thes
 
 >note, insert math equation
 
+As in HoneyBADGER, the alternative state transition probability is fixed to 1e-6 ( 'infercnv::run(HMM_transition_prob=1e-6)' )
+
+
+An example showing the state distributions and residual expression intensities for corresponding samples and chromosomes are shown below:
+
+<img src="images/infercnv_i3HMM_example.png" />
+
+Above, it's clear how the residual expression intensities match the corresponding deletion, neutral, and amplification states for the corresponding chromosomes and samples.
+
+
 
 ## Differences between inferCNV and HoneyBADGER implementations of the i3 HMM
 
