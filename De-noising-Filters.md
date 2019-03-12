@@ -54,10 +54,11 @@ infercnv_obj = infercnv::run(infercnv_obj,
                              cluster_by_groups=T, 
                              plot_steps=F,
                              denoise=T,
-                             sd_amplifier=3,
-                             noise_logistic=TRUE
+                             sd_amplifier=3,  # sets midpoint for logistic
+                             noise_logistic=TRUE # turns gradient filtering on
                              )
 ```
 
 <img src="images/denoise_logistic_sd3.png" />
 
+The midpoint for the sigmoidal curve (logistic function) is set based on the sd_amplifier (or alternative, fixed value at a 'noise_filter' setting), and this is enabled by setting 'noise_logistic=TRUE'.
