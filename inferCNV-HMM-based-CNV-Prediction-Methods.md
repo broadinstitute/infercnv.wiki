@@ -28,11 +28,11 @@ The formatting is like so:
 
 ```
 cell_group_name                         cnv_name        state   chr     start   end
-malignant_MGH36.malignant_MGH36_s1      chr1-region_1   1       chr1    14363   6674667
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     chr1    6684926 120935937
-malignant_MGH36.malignant_MGH36_s1      chr1-region_3   1       chr1    121107124       151222012
-malignant_MGH36.malignant_MGH36_s1      chr1-region_4   1.5     chr1    151227179       156629324
-malignant_MGH36.malignant_MGH36_s1      chr1-region_5   1       chr1    156691683       249143716
-malignant_MGH36.malignant_MGH36_s1      chr2-region_6   1       chr2    217730  242708231
-malignant_MGH36.malignant_MGH36_s1      chr3-region_7   1.5     chr3    3168600 11599139
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     chr1    3696784 144612683
+malignant_MGH36.malignant_MGH36_s1      chr1-region_4   1.5     chr1    151336778       156213123
+malignant_MGH36.malignant_MGH36_s1      chr3-region_7   1.5     chr3    3168600 10285427
+malignant_MGH36.malignant_MGH36_s1      chr3-region_9   1.5     chr3    45429998        49460186
+malignant_MGH36.malignant_MGH36_s1      chr4-region_11  0.5     chr4    53179   187134610
+malignant_MGH36.malignant_MGH36_s1      chr5-region_13  1.5     chr5    134181370       177037348
+...
 ```
