@@ -22,7 +22,7 @@ Click the [i3 HMM](infercnv-i3-HMM-type) or [i6 HMM](infercnv-i6-HMM-type) links
 
 CNV region reports are provided in the following files:
 
--  '*.pred_cnv_regions.dat' : summary containing the CNV region coordinates, state assignments, and cell groupings.  
+-  'HMM_CNV_predictions.*.pred_cnv_regions.dat' : summary containing the CNV region coordinates, state assignments, and cell groupings.  
 
 The formatting is like so:
 
@@ -36,3 +36,9 @@ malignant_MGH36.malignant_MGH36_s1      chr4-region_11  0.5     chr4    53179   
 malignant_MGH36.malignant_MGH36_s1      chr5-region_13  1.5     chr5    134181370       177037348
 ...
 ```
+
+In the simple case where the HMM is run on all cells for a given patient sample, the cell group name will correspond to all cells for that sample.  However, if there was a search for tumor subclusters (tumor heterogeneity, enabled by infercnv::run(analysis_mode='subclusters')), then the sample may be divided into subclusters and you'll need to cross-reference the corresponding 'HMM_CNV_predictions.*.cell_groupings' file.
+
+
+
+
