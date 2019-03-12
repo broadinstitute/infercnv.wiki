@@ -25,4 +25,8 @@ where 'i' is the residual expression intensity, and X corresponds to the CNV sta
 
 As in HoneyBADGER and our i3 HMM, the alternative state transition probability is fixed to 1e-6 ( 'infercnv::run(HMM_transition_prob=1e-6)' )
 
+Our approach involving simulating the hspike for calibrating the HMM state expression intensity distributions is shown below:
+
+<img src="images/inferCNV_i6HMM_calibration.png" />
+
 
