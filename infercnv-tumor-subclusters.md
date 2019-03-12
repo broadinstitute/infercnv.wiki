@@ -16,3 +16,10 @@ The parameters that impact the hierarchical clustering based tree partitioning i
 - 'infercnv::run(hclust_method='ward.D2')  : the clustering method to use.  All built-in R hclust methods are supported.  We find 'ward.D2' (default) to work best.
 
 - 'infercnv::run(tumor_subcluster_partition_method='random_trees') : method used for partitioning the hierarchical clustering tree.  Options include ('random_trees', 'qnorm').  These are described further below.  Both methods rely on the 'infercnv::run(tumor_subcluster_pval=0.05)' setting for determining cut-points in the hierarchical tree.
+
+#### 'random_trees' method
+
+This method was inspired by the [SHC method](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5708128/). We utilize a non-parameteric method that involves comparing the hierarchical tree height to a null distribution of tree heights derived from trees involving randomly permuted genes.  If the observed tree height is found to be statistically significant according to the 'infercnv::run(tumor_subcluster_pval=0.05)' setting, the tree is bifurcated.  This procedure is then applied recursively to the split trees and splitting will continue to occur until a maximum recursion depth is reached, the clade under study has too few members, or the subtree height is found to not be significant under the corresponding null distribution.  
+
+An advantage of this method is that it will not partition a sample of cells if there's insufficient evidence for tumor heterogeneity.  A disadvantage is that the method is relatively slow, given that it needs to perform 100 separate tree constructions at each tested bifurcation in order to generate a null distribution.  However, parallelization is enabled and the 'infercnv::run(num_threads=4)' can be further increased to speed up the process.
+
