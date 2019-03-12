@@ -39,6 +39,21 @@ malignant_MGH36.malignant_MGH36_s1      chr5-region_13  1.5     chr5    13418137
 
 In the simple case where the HMM is run on all cells for a given patient sample, the cell group name will correspond to all cells for that sample.  However, if there was a search for tumor subclusters (tumor heterogeneity, enabled by infercnv::run(analysis_mode='subclusters')), then the sample may be divided into subclusters and you'll need to cross-reference the corresponding 'HMM_CNV_predictions.*.cell_groupings' file.
 
+- 'HMM_CNV_predictions.*.cell_groupings' : provides a listing of tumor subclusters and cell membership.  Formatting is like so:
+
+```
+cell_group_name                         cell
+malignant_MGH36.malignant_MGH36_s1      MGH36_P3_E06
+malignant_MGH36.malignant_MGH36_s1      MGH36_P10_E07
+malignant_MGH36.malignant_MGH36_s1      MGH36_P3_C04
+malignant_MGH36.malignant_MGH36_s1      MGH36_P3_A09
+malignant_MGH36.malignant_MGH36_s1      MGH36_P2_A08
+malignant_MGH36.malignant_MGH36_s1      MGH36_P10_B08
+malignant_MGH36.malignant_MGH36_s1      MGH36_P8_H09
+...
+```
+
+
 
 
 
