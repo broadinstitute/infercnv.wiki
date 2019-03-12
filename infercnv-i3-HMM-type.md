@@ -12,7 +12,11 @@ Those residual expression intensities that would be considered significantly dif
 
 The HMM state emissions do not directly reflect emission probabilities from these distributions, but rather the reflect the relative likelihood of being emitted from the corresponding distribution.
 
->note, insert math equation
+Emission probabilities are computed as:
+
+<img src="images/iHMM_emission_formula.png" />
+
+where 'i' is the residual expression intensity, and X corresponds to the CNV state parameterization.
 
 As in HoneyBADGER, the alternative state transition probability is fixed to 1e-6 ( 'infercnv::run(HMM_transition_prob=1e-6)' )
 
