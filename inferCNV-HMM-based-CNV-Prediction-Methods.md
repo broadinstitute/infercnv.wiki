@@ -53,6 +53,37 @@ malignant_MGH36.malignant_MGH36_s1      MGH36_P8_H09
 ...
 ```
 
+- 'HMM_CNV_predictions.*.pred_cnv_genes.dat' : contains the per-cell, per-gene CNV state-level assignment.  The file formatting is like so:
+
+```
+cell_group_name                         gene_region_name state   gene    chr     start   end
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     DFFB    chr1    3696784 3713068
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     C1orf174        chr1    3773845 3801993
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     RPL22   chr1    3805689 3816857
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     ICMT    chr1    6241329 6269449
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     ACOT7   chr1    6281253 6296032
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     NOL9    chr1    6324329 6454451
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     KLHL21  chr1    6581407 6614595
+...
+```
+
+This makes it easy to find if there are certain genes of interest that are predicted to be amplified or deleted in any of the samples.  For example, this sample corresponds to oligodendroglioma (type of brain tumor), a tumor type where the EGFR gene is often found amplified and as a driver or contributor to tumorigenesis.  We can do a quick search for EGFR like so:
+
+``` bash
+grep EGFR HMM_CNV_predictions.HMMi6.hmm_mode-samples.Pnorm_0.5.pred_cnv_genes.dat
+```
+and we find:
+```
+malignant_MGH36.malignant_MGH36_s1	chr7-region_16	2	EGFR	chr7	54819943	54827667
+malignant_93.malignant_93_s1	chr7-region_109	1.5	EGFR	chr7	54819943	54827667
+malignant_97.malignant_97_s1	chr7-region_160	1.5	EGFR	chr7	54819943	54827667
+```
+
+so it appears that EGFR is predicted to be amplified as part of a larger CNV region containing one extra copy in samples: malignant_93.malignant_93 and malignant_97.malignant_97, and a CNV at 2x duplication in sample malignant_MGH36.malignant_MGH36.
+
+>Note, one limitation of this approach is that the amplified or deleted gene of interest must be found within a larger region of CNV, and that the amplification or deletion level is assumed to be constant over that reported CNV region.  This is a useful operative assumption, but not an entirely valid one - as EGFR in this case may be more heavily amplified within that larger CNV region, more than other neighboring genes, and this feature would not be ascertained by this method.
+
+
 
 
 
