@@ -83,7 +83,7 @@ so it appears that EGFR is predicted to be amplified as part of a larger CNV reg
 
 >Note, one limitation of this approach is that the amplified or deleted gene of interest must be found within a larger region of CNV, and that the amplification or deletion level is assumed to be constant over that reported CNV region.  This is a useful operative assumption, but not an entirely valid one - as EGFR in this case may be more heavily amplified within that larger CNV region, more than other neighboring genes, and this feature would not be ascertained by this method.
 
-
+- Finally, a file called 'HMM_CNV_predictions.*.genes_used.dat' is provided, which lists all genes that were under consideration in this analysis.  Not all genes in the genome will be included here, as this will only include genes that were found minimally expressed in cells and retained in the expression matrix during inferCNV processing.
 
 
 
