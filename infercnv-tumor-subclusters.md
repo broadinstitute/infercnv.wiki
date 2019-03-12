@@ -23,3 +23,12 @@ This method was inspired by the [SHC method](https://www.ncbi.nlm.nih.gov/pmc/ar
 
 An advantage of this method is that it will not partition a sample of cells if there's insufficient evidence for tumor heterogeneity.  A disadvantage is that the method is relatively slow, given that it needs to perform 100 separate tree constructions at each tested bifurcation in order to generate a null distribution.  However, parallelization is enabled and the 'infercnv::run(num_threads=4)' can be further increased to speed up the process.
 
+#### 'qnorm' method
+
+This involves a parametric approach that cuts the hierarchical tree at the tree height quantile corresponding to the quantile of a normal distribution of the tree heights where the percentile = 'infercnv::run(tumor_subcluster_pval=0.05)'.
+
+The advantage of this approach is that it is a fast approach for exploring groups of cells that may represent tumor heterogeneity instead of being restricted to running all cells through as a single sample. The disadvantage is that it will split the hierarchical tree even when there is no true statistical evidence for heterogeneity. It is really only a simple dynamic way of exploring potential heterogeneity during an inferCNV run.
+
+### Additional tumor subclustering methods
+
+TBD 
