@@ -3,6 +3,8 @@
 * [Running InferCNV](Running-InferCNV)
 * [Applying Noise Filters](De-noising-Filters)
 * [Predicting CNV via HMM](inferCNV-HMM-based-CNV-Prediction-Methods)
+   * [i3 HMM](infercnv-i3-HMM-type)
+   * [i6 HMM - default](infercnv-i6-HMM-type)
 * [Interpreting the Figure](https://github.com/broadinstitute/inferCNV/wiki/Interpreting-the-figure)
 * [Inputs to InferCNV](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
 * [Outputs from InferCNV](Output-Files)
