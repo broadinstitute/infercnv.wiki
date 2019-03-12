@@ -42,7 +42,7 @@ See the above example to explore the example inputs provided.  These required in
 ## Citation
 Please use the following citation:
 
-inferCNV of the Trinity CTAT Project.  https://github.com/broadinstitute/inferCNV
+    inferCNV of the Trinity CTAT Project.  https://github.com/broadinstitute/inferCNV
 
 
 This methodology was leveraged in these earlier studies, which inspired the development of the inferCNV software:
