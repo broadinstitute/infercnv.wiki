@@ -24,3 +24,5 @@ write.table(round(counts_matrix, digits=3), file='sc.10x.counts.matrix', quote=F
 
 Now, the data is ready for use with InferCNV.
 
+>When using infercnv::run(), set 'cutoff=0.1' with 10xGenomics data, instead of the default (1) we tend to use with smartSeq2 and less sparse data.
+
