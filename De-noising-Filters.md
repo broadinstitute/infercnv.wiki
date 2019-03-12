@@ -43,3 +43,21 @@ infercnv_obj = infercnv::run(infercnv_obj,
 
 <img src="images/denoise_dynamic_sd1.5.png" />
 
+## Adjusting intensities via sigmoidal function (logistic)
+
+Instead of applying a strict threshold, you can apply a filtering gradient by applying a sigmoidal function that reduces intensities near the mean more than intensities more distant from the mean. An example of applying this 'noise_logistic' is shown below.
+
+``` r
+infercnv_obj = infercnv::run(infercnv_obj,
+                             cutoff=1, # cutoff=1 works well for Smart-seq2, and cutoff=0.1 works well for 10x Genomics
+                             out_dir=out_dir, 
+                             cluster_by_groups=T, 
+                             plot_steps=F,
+                             denoise=T,
+                             sd_amplifier=3,
+                             noise_logistic=TRUE
+                             )
+```
+
+<img src="images/denoise_logistic_sd3.png" />
+
