@@ -43,7 +43,7 @@ infercnv_obj = infercnv::run(infercnv_obj,
 
 <img src="images/denoise_dynamic_sd1.5.png" />
 
-## Adjusting intensities via sigmoidal function (logistic)
+## Adjusting intensities via sigmoidal (logistic) function 
 
 Instead of applying a strict threshold, you can apply a filtering gradient by applying a sigmoidal function that reduces intensities near the mean more than intensities more distant from the mean. An example of applying this 'noise_logistic' is shown below.
 
