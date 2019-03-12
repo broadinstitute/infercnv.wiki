@@ -12,3 +12,8 @@ We currently support two models for HMM-based CNV prediction, what we refer to a
     - 2x: addition of two copies
     - 3x: essentially a placeholder for >2x copies but modeled as 3x.
 
+The i6 HMM uses characteristics of the normal (reference) cells to generate an 'in silico spike-in' of single cell expression data containing varying levels of CNV that match the above six states.  This 'in silico spike-in' data progresses through the inferCNV processing steps along with the input data, and the resulting 'in silico spike-in' residual expression intensities are used to calibrate the HMM emission states for each of the corresponding CNV levels.  
+
+Additionally, predicted CNV regions are further analyzed using a Bayesian Network (similar to [HoneyBADGER](https://github.com/JEFworks/HoneyBADGER) but with modifications) to compute the posterior probability of that CNV region belonging to a given state for each cell.  CNV regions with mean posterior probabilities of being normal (no CNV) that are above a maximum threshold are removed as likely false positive predictions.
+
+Click the [i3 HMM](infercnv-i3-HMM-type) or [i6 HMM](infercnv-i6-HMM-type) links for more specific details for each method.
