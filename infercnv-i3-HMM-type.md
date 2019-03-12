@@ -27,6 +27,9 @@ Above, it's clear how the residual expression intensities match the correspondin
 
 ## Differences between inferCNV and HoneyBADGER implementations of the i3 HMM
 
-content forthcoming
+Note that HoneyBADGER and inferCNV have many technical differences in data pre-processing prior to reaching the HMM prediction state. In addition, there are differences below in how the i3 HMM is modeled.  It is important to note these differences so that one doesn't attempt to use the inferCNV i3 HMM in place of experimenting directly with HoneyBADGER, as inferCNV i3 is not an exact clone for this method, even though there are many features in common.  We include the i3 HMM as a fall-back and flexible option to be used independently from the inferCNV i6 HMM model.
 
+* in inferCNV, setting the mean for the alt distributions based on the ks-test is based on the number of cells that were sampled. In HoneyBADGER, the sample size for the ks-test is currently fixed at 101.
+
+* in inferCNV, the emission probabilities are modeled based on a relative preference for an expression intensity to be emitted from a given state as compared to the alternative states (see details above).  In HoneyBADGER, the emission probabilities are directly derived from the underlying state distributions.
 
