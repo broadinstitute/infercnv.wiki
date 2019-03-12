@@ -1,4 +1,4 @@
-## InferCNV: Inferring copy number variation from tumor single cell RNA-Seq data
+# InferCNV: Inferring copy number variation from tumor single cell RNA-Seq data
 
 <img src="images/infercnv.logo.png" width=600 />
 
@@ -72,6 +72,6 @@ Now that you've gotten the example to work, use the menu in the upper right to n
 
 Please connect with us on our Trinity-CTAT forum at <https://groups.google.com/forum/#!forum/trinity_ctat_users>
 
-# Funding
+## Funding
 
 Funding for the inferCNV project is provided by [NCI ITCR](https://itcr.cancer.gov/) as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki).
