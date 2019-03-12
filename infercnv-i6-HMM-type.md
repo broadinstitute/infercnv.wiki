@@ -36,9 +36,14 @@ The variance for the CNV state residual expression intensity is estimated based 
 
 ## Posterior Probabilities for CNV States as per Bayesian Network
 
-Todo, show boxplots for probabilities, show PNormal heatmap
+Given the identified Copy Number Variation regions from the Hidden Markov Model, a Bayesian latent mixture model is implemented to identify the posterior probabilities of alteration status in each cell and whole CNV region. This method is leveraged to combat possible miss identification by the HMM of CNV's or cells that might not be true CNV's (false positives). 
 
+CNV regions are defined as a subset of adjacent cells and genes that are labeled by the HMM as a single, non-normal CNV state. HMM provides CNV state predictions on an individual gene basis, the multi-state Bayesian mixture model compliments the HMM predictions by providing predictions on a individual cell basis. It is presumed that a single CNV event belongs to a single state, as you cannot have an amplification or deletion of different magnitude occur simultaneously in a single event. Given this notion, multi-state Bayesian mixture model allows for the contrast in probabilities of single CNV regions belonging to each individual CNV state. By default, CNV's with a probability of being normal (represented in the model by the normal state) above a user specified threshold are relabeled as normal states. 
 
+The Bayesian latent mixture model is written in BUGS (Bayesian Inference Using Gibbs Sampling) and implemented using the R package rJAGS for Monte Carlo Markov Chain simulations (Plummer, M. 2013). 
+
+<img src="images/BayesModelGraph" />
+<figcaption> **Graphical representation of the Bayesian Network mixture model used to estimate the posterior probability of each cell containing a given CNV.** The node GeneExp is the likelihood of the observed gene expression data given parameters &mu;<sub>k</sub> (mean expression for CNV state k) and &tau;<sub>k</sub> (precision = 1/var for CNV state k). C and G represents the number of cells and genes respectively. &epsilon;<sub>j</sub> is the latent variable representing cell specific CNV level (state membership), and &theta; is a hyperparameter corresponding to the probability of each CNV level. Squared values are observed variables, circles correspond to random variables. The &epsilon;<sub>j</sub> (cell-specific CNV whole region state prediction) is the main target of our prediction efforts. </figcaption>
 
 ## Filtering out low-probability CNVs
 
