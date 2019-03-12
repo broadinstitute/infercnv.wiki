@@ -34,3 +34,13 @@ Our approach involving simulating the hspike for calibrating the HMM state expre
 
 The variance for the CNV state residual expression intensity is estimated based on the number of cells targeted for HMM prediction (ie. the sample size, or size of a predefined tumor subcluster/clonal subtype). All modeled CNV expression intensity distributions are set to the same variance (the median variance of all hspike CNV modeled intensity distributions), and assigned the mean of the corresponding hspike CNV distribution.  Emission probabilities are then computed as described above. 
 
+## Posterior Probabilities for CNV States as per Bayesian Network
+
+Todo, show boxplots for probabilities, show PNormal heatmap
+
+
+
+## Filtering out low-probability CNVs
+
+Todo, value of BayesPNormal, default value = 0.5
+Maybe show before/after rerunning w/ lower BayesPNormal setting
