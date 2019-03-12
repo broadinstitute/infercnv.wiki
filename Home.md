@@ -42,9 +42,12 @@ See the above example to explore the example inputs provided.  These required in
 ## Citation
 Please use the following citation:
 
-[Anoop P. Patel, Itay Tirosh, et al. Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma. Science. 2014 Jun 20: 1396-1401](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4123637/)
+inferCNV of the Trinity CTAT Project.  https://github.com/broadinstitute/inferCNV
 
-This methodology was also used in:
+
+This methodology was leveraged in these earlier studies, which inspired the development of the inferCNV software:
+
+[Anoop P. Patel, Itay Tirosh, et al. Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma. Science. 2014 Jun 20: 1396-1401](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4123637/)
 
 [Tirosh I et al. Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq. Science. 2016 Apr 8;352(6282):189-96](http://www.ncbi.nlm.nih.gov/pubmed/27124452)
 
