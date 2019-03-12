@@ -26,3 +26,20 @@ infercnv_obj = infercnv::run(infercnv_obj,
 <img src="images/denoise_hard_filter.png" />
 
 
+## Filtering using Dynamic thresholding (default setting)
+
+By default, the hard cutoffs for denoising are computed based on the standard deviation of the residual normal expression values.  This thresholding can be adjusted using the 'sd_amplifier' setting.  For example, we can use 1.5 * the standard deviation for filtering like so:
+
+``` R
+infercnv_obj = infercnv::run(infercnv_obj,
+                             cutoff=1, # cutoff=1 works well for Smart-seq2, and cutoff=0.1 works well for 10x Genomics
+                             out_dir=out_dir, 
+                             cluster_by_groups=T, 
+                             plot_steps=F,
+                             denoise=T,
+                             sd_amplifier=1.5  ## set dynamic thresholding based on the standard deviation value.
+                             )
+```
+
+<img src="images/denoise_dynamic_sd1.5.png" />
+
