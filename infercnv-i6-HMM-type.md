@@ -25,8 +25,12 @@ where 'i' is the residual expression intensity, and X corresponds to the CNV sta
 
 As in HoneyBADGER and our i3 HMM, the alternative state transition probability is fixed to 1e-6 ( 'infercnv::run(HMM_transition_prob=1e-6)' )
 
+## Calibrating CNVs residual intensity distributions via the hspike
+
 Our approach involving simulating the hspike for calibrating the HMM state expression intensity distributions is shown below:
 
 <img src="images/inferCNV_i6HMM_calibration.png" />
 
+
+The variance for the CNV state residual expression intensity is estimated based on the number of cells targeted for HMM prediction (ie. the sample size, or size of a predefined tumor subcluster/clonal subtype). All modeled CNV expression intensity distributions are set to the same variance (the median variance of all hspike CNV modeled intensity distributions), and assigned the mean of the corresponding hspike CNV distribution.  Emission probabilities are then computed as described above. 
 
