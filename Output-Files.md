@@ -33,11 +33,11 @@ The above 'preliminary' object is used to generate the 'infercnv.preliminary.png
 
 If you want to interact with any of the object files, the essential features to be aware of include the following slots of the inferCNV S4 object:
 
-- 'infercnv_obj@expr.data' : contains the processed expression matrix as it exists at the end of that stage for which that inferCNV object represents.
+- 'infercnv_obj\@ expr.data' : contains the processed expression matrix as it exists at the end of that stage for which that inferCNV object represents.
 
-- 'infercnv_obj@reference_grouped_cell_indices' : list containing the expression matrix column indices that correspond to each of the normal (reference) cell types.
+- 'infercnv_obj\@reference_grouped_cell_indices' : list containing the expression matrix column indices that correspond to each of the normal (reference) cell types.
 
-- 'infercnv_obj@observation_grouped_cell_indices' : similar list as above, but corresponds to the tumor cell types.
+- 'infercnv_obj\@observation_grouped_cell_indices' : similar list as above, but corresponds to the tumor cell types.
 
 Based on the above slots, it would be straightforward to extract info of interest and/or move data into other analysis frameworks.
 
