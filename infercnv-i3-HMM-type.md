@@ -14,7 +14,7 @@ The HMM state emissions do not directly reflect emission probabilities from thes
 
 Emission probabilities are computed as:
 
-<img src="images/iHMM_emission_formula.png" width=100 />
+<img src="images/iHMM_emission_formula.png" width=300 />
 
 where 'i' is the residual expression intensity, and X corresponds to the CNV state parameterization.
 
