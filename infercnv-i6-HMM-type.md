@@ -43,7 +43,7 @@ CNV regions are defined as a subset of adjacent cells and genes that are labeled
 The Bayesian latent mixture model is written in BUGS (Bayesian Inference Using Gibbs Sampling) and implemented using the R package rJAGS for Monte Carlo Markov Chain simulations (Plummer, M. 2013). 
 
 ![](images/BayesModelGraph.png)
-<img src="images/BayesModelGraph.png" width="400" />
+<img align="left" src="images/BayesModelGraph.png" width="400" />
 ***Graphical representation of the Bayesian Network mixture model used to estimate the posterior probability of each cell containing a given CNV.** The node GeneExp is the likelihood of the observed gene expression data given parameters &mu;<sub>k</sub> (mean expression for CNV state k) and &tau;<sub>k</sub> (precision = 1/var for CNV state k). C and G represents the number of cells and genes respectively. &epsilon;<sub>j</sub> is the latent variable representing cell specific CNV level (state membership), and &theta; is a hyperparameter corresponding to the probability of each CNV level. Squared values are observed variables, circles correspond to random variables. The &epsilon;<sub>j</sub> (cell-specific CNV whole region state prediction) is the main target of our prediction efforts.*
 
 ### Probability Plots: 
