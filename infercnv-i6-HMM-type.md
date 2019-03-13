@@ -91,8 +91,13 @@ Trace plots should appear flat, this ensures that simulations are coming from a 
 Because of the stochastic nature of the simulation, continuous variables should look like flat 'fuzzy caterpillars'. 
 Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
 
+<img src="images/CellDensityTrace.png" />
+<img src="images/CNVDensityTrace.png" />
+
 #### Autocorrelation plots 
 Autocorrelation plots are a way to evaluate the randomness of the data, comparing simulated values at a specific iteration to previous iterations (lags). Autocorrelation plots show the correlation coefficients, a value between 1 and -1. values around 1 and -1 show correlation while values around 0 show no correlation. 
+
+<img src="images/AutocorrellationPlots.png" />
 
 #### Gelman Plots 
 Gelman Plots are another source for determining convergence. Gelman plots are created for each CNV state probability (theta). The black line should converge onto the horizontal line stationary at 1. 
