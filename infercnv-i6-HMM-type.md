@@ -69,9 +69,6 @@ The 6 states correspond to the following CNV events:
 <br><br><br><br><br><br><br><br>
 </em>
 
-### Diagnostic Plots and Tables:
-Several diagnostic plots can be generated after the Bayesian model has finished. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
-
 ## Filtering out low-probability CNVs
 
 CNV regions identified by the HMM are filtered out if the CNV region's posterior probability of being normal exceeds a specified threshold. This combats possibility of miss identified CNV's by removing CNV's that are most likely to be normal and not a true CNV events. 
@@ -83,3 +80,7 @@ The Bayesian network latent mixture model can be completely avoided by setting `
 <em> 
 <b> The following figure shows predicted CNVs and how CNV identification changes as the normal posterior probability threshold changes. </b> The arrows indicate what threshold value is being applied in the visualization. As the threshold decreases, more CNVs are filtered out as more CNVs have normal probabilities above the new decreased threshold. The colors correspond to the level of the deletion or amplification event (states); dark blue:0x, light blue:0.5x, white:1.0x (normal), light red:1.5x, red:2.0x, dark red:3x. These CNVs come from the InferCNV example dataset. 
 </em>
+
+
+### Diagnostic Plots and Tables:
+Several diagnostic plots can be generated after the Bayesian model has finished. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
