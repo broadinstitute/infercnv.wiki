@@ -82,7 +82,7 @@ The Bayesian network latent mixture model can be completely avoided by setting `
 </em>
 
 
-### Diagnostic Plots and Tables:
+## Diagnostic Plots and Tables:
 Several diagnostic plots and tables are created for the Bayesian network model to ensure convergence along with providing credibility intervals. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
 
 #### Density And Trace Plots
