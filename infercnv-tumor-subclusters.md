@@ -4,6 +4,11 @@ By default, inferCNV operates at the level of whole samples, such as all cells d
 
 By setting **infercnv::run(analysis_mode='subclusters')**, inferCNV will attempt to partition cells into groups having consistent patterns of CNV.  CNV prediction (via HMM) would then be performed at the level of the subclusters rather than whole samples.
 
+The view below shows differences obtained when performing HMM predictions at the level of whole samples as compared to subclusters. 
+
+<img src="images/denoised_vs_sample_vs_subcluster.png" />
+
+>TODO: show version w/ more cells, gives better resolution for subclusters.
 
 The methods available for defining tumor subclusters will continue to be expanded.  We've currently had best success with using hierarchical clustering based methods.
 
