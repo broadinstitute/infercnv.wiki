@@ -96,3 +96,4 @@ Autocorrelation plots are a way to evaluate the randomness of the data, comparin
 
 #### Gelman Plots 
 Gelman Plots are another source for determining convergence. Gelman plots are created for each CNV state probability (theta). The black line should converge onto the horizontal line stationary at 1. 
+<img src="images/GelmanPlot.png" />
