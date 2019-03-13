@@ -54,8 +54,9 @@ By default InferCNV generates several posterior probability plots. For each pred
 
 <img align="left" src="images/NormalProbabilities.png" width="350" />
 <em> 
-</br>
+<br><br><br>
 <b> Heat map showing the probability of each CNV being not being normal. </b> Color intensities correspond to the posterior probability between 0 and 1 of the CNV regions not being normal (1 - P(CNV=normal)).
+<br><br><br>
 </em>
 
 ### Diagnostic Plots and Tables:
