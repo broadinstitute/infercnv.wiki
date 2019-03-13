@@ -49,6 +49,7 @@ The Bayesian latent mixture model is written in BUGS (Bayesian Inference Using G
 ### Probability Plots: 
 By default InferCNV generates several posterior probability plots. For each predicted CNV region, the posterior probability of the entire CNV region belonging to each of the 6 states is plotted in ***cnvProbs.pdf***, along with posterior probability of each cell line belonging to each state in ***cellProbs.pdf***. The plot ***NormalProbabilities.png*** visualizes the predicted CNV's on the heat map with color intensities corresponding to the posterior probability of that CNV region not being normal (1-P(cnv=normal)).
 
+<br>
 
 ![](images/PosteriorProbBox.png)
 ***Box plots showing the posterior probability of each CNV belonging to each possible state.** The arrows point to which CNV regions the box plots correspond to on the heat map.*
@@ -57,10 +58,9 @@ By default InferCNV generates several posterior probability plots. For each pred
 <em> 
 <br><br><br>
 <b> Heat map showing the probability of each CNV being not being normal. </b> Color intensities correspond to the posterior probability between 0 and 1 of the CNV regions not being normal (1 - P(CNV=normal)).
-<br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br>
 </em>
 
-<br>
 ### Diagnostic Plots and Tables:
 Several diagnostic plots can be generated after the Bayesian model has finished. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
 
