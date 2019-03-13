@@ -45,6 +45,12 @@ The Bayesian latent mixture model is written in BUGS (Bayesian Inference Using G
 ![](images/BayesModelGraph.png)
 ***Graphical representation of the Bayesian Network mixture model used to estimate the posterior probability of each cell containing a given CNV.** The node GeneExp is the likelihood of the observed gene expression data given parameters &mu;<sub>k</sub> (mean expression for CNV state k) and &tau;<sub>k</sub> (precision = 1/var for CNV state k). C and G represents the number of cells and genes respectively. &epsilon;<sub>j</sub> is the latent variable representing cell specific CNV level (state membership), and &theta; is a hyperparameter corresponding to the probability of each CNV level. Squared values are observed variables, circles correspond to random variables. The &epsilon;<sub>j</sub> (cell-specific CNV whole region state prediction) is the main target of our prediction efforts.*
 
+### Probability Plots: 
+By default InferCNV generates several posterior probability plots. For each predicted CNV region, the posterior probability of the entire CNV region belonging to each of the 6 states is plotted in ***cnvProbs.pdf***, along with posterior probability of each cell line belonging to each state in ***cellProbs.pdf***.
+![](images/PosteriorProbBox.png)
+
+### Diagnostic Plots and Tables:
+Several diagnostic plots can be generated after the Bayesian model has finished. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
 
 ## Filtering out low-probability CNVs
 
