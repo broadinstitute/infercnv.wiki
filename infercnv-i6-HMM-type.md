@@ -93,7 +93,7 @@ Trace plots should appear flat, this ensures that simulations are coming from a 
 Because of the stochastic nature of the simulation, continuous variables should look like flat 'fuzzy caterpillars'. 
 Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
 
-<br><br>
+<br>
 
 <img align="left" src="images/CellDensityTrace.png" width="350" />
 <img align="left" src="images/CNVDensityTrace.png" width="320" />
