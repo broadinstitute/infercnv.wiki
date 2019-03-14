@@ -1,6 +1,12 @@
 ## Diagnostic Plots and Tables:
 Several diagnostic plots and tables are created for the Bayesian network model to ensure convergence along with providing credibility intervals. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
 
+##Outline
+- [Diagnostic Plots and Tables](#diagnostic-plots-and-tables)
+    * [Density And Trace Plots](#density-and-trace-plots)
+    * [Autocorrelation plots](#autocorrelation-plots)
+    * [Gelman Plots](#gelman-plots)
+
 #### Density And Trace Plots
 Density and trace plots are used to help determine if the Markov chains are stable and the symmetry of the data. 
 Trace plots should appear flat, this ensures that simulations are coming from a stable Markov chain. 
