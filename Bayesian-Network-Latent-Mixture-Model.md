@@ -5,8 +5,8 @@ Given the identified Copy Number Variation regions from the Hidden Markov Model,
 
 ## Outline
 - [Intro](#intro)
-- [Posterior Probabilities for CNV States as per Bayesian Network](#posterior-probabilities-for-cnv-states-as-per-bayesian-network)
-    * [Probability Plots](#probability-plots)
+- [Methods](#methods)
+- [Probability Plots](#probability-plots)
 - [Filtering out low-probability CNVs](#filtering-out-low-probability-cnvs)
 
 ## Methods 
