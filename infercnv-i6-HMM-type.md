@@ -64,7 +64,9 @@ The 6 states correspond to the following CNV events:
 
 <img align="left" src="images/NormalProbabilities.png" width="400" />
 <em> 
+
 <br><br><br>
+
 <b> Heat map showing the probability of each CNV being not being normal. </b> Color intensities correspond to the posterior probability between 0 and 1 of the CNV regions not being normal (1 - P(CNV=normal)). The darker the red, the greater the probability that CNV is not normal. 
 <br><br><br><br><br><br><br><br>
 </em>
@@ -82,7 +84,7 @@ The Bayesian network latent mixture model can be completely avoided by setting `
 </em>
 
 
-### Diagnostic Plots and Tables:
+## Diagnostic Plots and Tables:
 Several diagnostic plots and tables are created for the Bayesian network model to ensure convergence along with providing credibility intervals. By default these plots are not generated but can be by setting the option ```R diagnostic = TRUE ```.
 
 #### Density And Trace Plots
@@ -91,8 +93,16 @@ Trace plots should appear flat, this ensures that simulations are coming from a 
 Because of the stochastic nature of the simulation, continuous variables should look like flat 'fuzzy caterpillars'. 
 Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
 
+<img align="left" src="images/CellDensityTrace.png" width="350" />
+<img align="left" src="images/CNVDensityTrace.png" width="320" />
+
+<br><br><br><br><br><br>
+
 #### Autocorrelation plots 
 Autocorrelation plots are a way to evaluate the randomness of the data, comparing simulated values at a specific iteration to previous iterations (lags). Autocorrelation plots show the correlation coefficients, a value between 1 and -1. values around 1 and -1 show correlation while values around 0 show no correlation. 
 
+<img src="images/AutocorrellationPlots.png" />
+
 #### Gelman Plots 
 Gelman Plots are another source for determining convergence. Gelman plots are created for each CNV state probability (theta). The black line should converge onto the horizontal line stationary at 1. 
+<img src="images/GelmanPlot.png" />
