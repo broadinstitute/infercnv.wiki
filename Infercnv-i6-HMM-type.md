@@ -46,7 +46,7 @@ The variance for the CNV state residual expression intensity is estimated based 
 
 Given the identified Copy Number Variation regions from the Hidden Markov Model, a Bayesian latent mixture model is implemented to identify the posterior probabilities of alteration status in each cell and whole CNV region. This method is leveraged to combat possible miss identification by the HMM of CNVs or cells that might not be true CNVs (false positives). HMM provides CNV state predictions on an individual gene basis, the multi-state Bayesian mixture model compliments the HMM predictions by providing predictions on a individual cell basis. the multi-state Bayesian mixture model allows for the contrast in probabilities of single CNV regions belonging to each individual CNV state. By default, CNVs with a probability of being normal (represented in the model by the normal state) above a user specified threshold are relabeled as normal states. 
 
-More information can be found on the [Bayesian latent mixture model](https://github.com/broadinstitute/infercnv/wiki/Bayesian-Network-Latent-Mixture-Model).wiki page.
+More information can be found on the [Bayesian latent mixture model](https://github.com/broadinstitute/infercnv/wiki/Bayesian-Network-Latent-Mixture-Model) wiki page.
 
 ## Filtering out low-probability CNVs
 
