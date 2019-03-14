@@ -4,10 +4,6 @@
 - [Posterior Probabilities for CNV States as per Bayesian Network](#posterior-probabilities-for-cnv-states-as-per-bayesian-network)
     * [Probability Plots](#probability-plots)
 - [Filtering out low-probability CNVs](#filtering-out-low-probability-cnvs)
-- [Diagnostic Plots and Tables](#diagnostic-plots-and-tables)
-    * [Density And Trace Plots](#density-and-trace-plots)
-    * [Autocorrelation plots](#autocorrelation-plots)
-    * [Gelman Plots](#gelman-plots)
 
 
 
