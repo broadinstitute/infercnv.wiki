@@ -2,7 +2,6 @@
 - [InferCNV i6 HMM](#infercnv-i6-hmm)
     * [Calibrating CNVs residual intensity distributions via the hspike](#calibrating-cnvs-residual-intensity-distributions-via-the-hspike)
 - [Posterior Probabilities for CNV States as per Bayesian Network](#posterior-probabilities-for-cnv-states-as-per-bayesian-network)
-    * [Probability Plots](#probability-plots)
 - [Filtering out low-probability CNVs](#filtering-out-low-probability-cnvs)
 
 
