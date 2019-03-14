@@ -1,4 +1,17 @@
-# inferCNV i6 HMM 
+## Outline
+- [InferCNV i6 HMM](#infercnv-i6-hmm)
+    * [Calibrating CNVs residual intensity distributions via the hspike](#calibrating-cnvs-residual-intensity-distributions-via-the-hspike)
+- [Posterior Probabilities for CNV States as per Bayesian Network](#posterior-probabilities-for-cnv-states-as-per-bayesian-network)
+    * [Probability Plots](#probability-plots)
+- [Filtering out low-probability CNVs](#filtering-out-low-probability-cnvs)
+- [Diagnostic Plots and Tables](#diagnostic-plots-and-tables)
+    * [Density And Trace Plots](#density-and-trace-plots)
+    * [Autocorrelation plots](#autocorrelation-plots)
+    * [Gelman Plots](#gelman-plots)
+
+
+
+## InferCNV i6 HMM
 
 The inferCNV i6 HMM is a six-state CNV model that predicts the following CNV levels:
 
