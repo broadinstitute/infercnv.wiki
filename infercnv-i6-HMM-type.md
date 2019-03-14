@@ -94,7 +94,7 @@ Because of the stochastic nature of the simulation, continuous variables should 
 Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
 
 <img align="left" src="images/CellDensityTrace.png" width="300" />
-<img align="right" src="images/CNVDensityTrace.png" width="300" />
+<img align="left" src="images/CNVDensityTrace.png" width="300" />
 
 <br><br><br><br><br><br>
 
