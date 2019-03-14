@@ -96,7 +96,7 @@ Density show the distribution of the simulated values and should appear relative
 <img align="left" src="images/CellDensityTrace.png" width="350" />
 <img align="right" src="images/CNVDensityTrace.png" width="350" />
 
-<br><br><br>
+<br><br><br><br><br><br>
 
 #### Autocorrelation plots 
 Autocorrelation plots are a way to evaluate the randomness of the data, comparing simulated values at a specific iteration to previous iterations (lags). Autocorrelation plots show the correlation coefficients, a value between 1 and -1. values around 1 and -1 show correlation while values around 0 show no correlation. 
