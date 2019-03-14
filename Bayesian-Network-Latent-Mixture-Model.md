@@ -2,6 +2,11 @@
 
 Given the identified Copy Number Variation regions from the Hidden Markov Model, a Bayesian latent mixture model is implemented to identify the posterior probabilities of alteration status in each cell and whole CNV region. This method is leveraged to combat possible miss identification by the HMM of CNVs or cells that might not be true CNVs (false positives). 
 
+## Outline
+- [Posterior Probabilities for CNV States as per Bayesian Network](#posterior-probabilities-for-cnv-states-as-per-bayesian-network)
+    * [Probability Plots](#probability-plots)
+- [Filtering out low-probability CNVs](#filtering-out-low-probability-cnvs)
+
 CNV regions are defined as a subset of adjacent cells and genes that are labeled by the HMM as a single, non-normal CNV state. HMM provides CNV state predictions on an individual gene basis, the multi-state Bayesian mixture model compliments the HMM predictions by providing predictions on a individual cell basis. It is presumed that a single CNV event belongs to a single state, as you cannot have an amplification or deletion of different magnitude occur simultaneously in a single event. Given this notion, multi-state Bayesian mixture model allows for the contrast in probabilities of single CNV regions belonging to each individual CNV state. By default, CNVs with a probability of being normal (represented in the model by the normal state) above a user specified threshold are relabeled as normal states. 
 
 The Bayesian latent mixture model is written in BUGS (Bayesian Inference Using Gibbs Sampling) and implemented using the R package rJAGS for Monte Carlo Markov Chain simulations (Plummer, M. 2013). rjags preforms 1000 iterations with a burn in of 500. 
