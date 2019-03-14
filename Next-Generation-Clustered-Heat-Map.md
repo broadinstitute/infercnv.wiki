@@ -5,7 +5,7 @@ NextGenHeatMap is used to create highly interactive heat maps for visualization 
 - [Installation](#installation)
 - [Requirements](#requirements)
 - [Running](#running)
-    * [Viewing heat map](#running_viewing-heat-map)
+    * [Viewing heat map](#viewing-heat-map)
 	* [Linkouts](#linkouts)
 - [Example](#example)
 - [Credit](#credit)
