@@ -6,7 +6,7 @@
    * [i3 HMM](infercnv-i3-HMM-type)
    * [i6 HMM - default](infercnv-i6-HMM-type)
 * [Bayesian Mixture Model](Bayesian-Network-Latent-Mixture-Model)
-   * [Diagnostic Plots](Diagnostic-Plots)
+   * [Diagnostics](Diagnostic-Plots)
 * [Tumor heterogeneity - define tumor subclusters](infercnv-tumor-subclusters)
 * [Interpreting the Figure](https://github.com/broadinstitute/inferCNV/wiki/Interpreting-the-figure)
 * [Inputs to InferCNV](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
