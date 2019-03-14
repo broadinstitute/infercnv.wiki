@@ -64,7 +64,9 @@ The 6 states correspond to the following CNV events:
 
 <img align="left" src="images/NormalProbabilities.png" width="400" />
 <em> 
+
 <br><br><br>
+
 <b> Heat map showing the probability of each CNV being not being normal. </b> Color intensities correspond to the posterior probability between 0 and 1 of the CNV regions not being normal (1 - P(CNV=normal)). The darker the red, the greater the probability that CNV is not normal. 
 <br><br><br><br><br><br><br><br>
 </em>
@@ -90,6 +92,8 @@ Density and trace plots are used to help determine if the Markov chains are stab
 Trace plots should appear flat, this ensures that simulations are coming from a stable Markov chain. 
 Because of the stochastic nature of the simulation, continuous variables should look like flat 'fuzzy caterpillars'. 
 Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
+
+<br><br>
 
 <img align="left" src="images/CellDensityTrace.png" width="350" />
 <img align="right" src="images/CNVDensityTrace.png" width="350" />
