@@ -11,7 +11,7 @@ NextGenHeatMap is used to create highly interactive heat maps for visualization 
 - [Credit](#credit)
 
 ## Installation
-In order to create the NG-CHM file, the R library **NGCHM** needs to be installed. The **tsvio** package needs to be installed before the NGCHM package. NGCHM can be installed by running the following command from within R:
+In order to create the NG-CHM file, the R library **infercnvNGCHM** along with **NGCHM** needs to be installed. The **tsvio** package should be installed before the NGCHM package. NGCHM can be installed by running the following command from within R:
 
 ```R
 install.packages("devtools")
@@ -25,10 +25,16 @@ Additional R packages necessary to create the heatmap include **ape** and **Rcol
 In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html) can be accessed through the following link.
 
 ## Requirements
-* Javascript 1.8, [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
-* [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html)
+* Javascript 1.8 
+* [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
+* [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html) Version 2.6.1 
 * R (Tested on R-3.5.1)
-* R libraries required include: NGCHM, tsvio, inferCNV, and RcolorBrewer
+* R libraries required include: 
+    * infercnvNGCHM
+    * NGCHM
+    * tsvio
+    * inferCNV 
+    * RcolorBrewer
 
 ## Running
 
