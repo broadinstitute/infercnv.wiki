@@ -33,5 +33,6 @@ A plot is created for each of the six chains, which corresponds to the CNV state
 #### Summary Tables 
 Summary tables are created for each CNV region. These summery tables contain the Mean, Standard Deviation, 95% CI, Median, Geweke Diagnostic with Fraction In 1st Window = 0.1 and 2nd Window = 0.5, for the posterior distributions for each of the 6 states (thetas). 
 The **Geweke** convergence diagnostic is a Z-score that reveals whether convergence is occurring. This is a Z-score with Normal(0,1), values 1.96 or more extreme are considered significant and therefore not converging.
+The **95% credibility interval** is given by the 2.5%, 50%, 97.5% quantiles. 
 
 <img src="images/summaryTable.png" />
