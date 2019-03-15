@@ -10,7 +10,7 @@ Several diagnostic plots and tables are created for the Bayesian network model t
 Density and trace plots are used to help determine if the Markov chains are stable and the symmetry of the data. 
 Trace plots should appear flat, this ensures that simulations are coming from a stable Markov chain. 
 Because of the stochastic nature of the simulation, continuous variables should look like flat 'fuzzy caterpillars'. 
-Density show the distribution of the simulated values and should appear relatively symmetrical around the mean. 
+Density show the posterior distribution of the simulated values and should appear relatively symmetrical around the mean. 
 
 <br>
 
