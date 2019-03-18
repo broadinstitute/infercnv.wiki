@@ -29,6 +29,9 @@ The right figure (theta) shows sampling of the predicted state probability for t
 Autocorrelation plots are a way to evaluate the randomness of the data, comparing simulated values at a specific iteration to previous iterations (lags). Autocorrelation plots show the correlation coefficients, a value between 1 and -1. values around 1 and -1 show correlation while values around 0 show no correlation. 
 
 <img src="images/AutocorrellationPlots.png" />
+<em>
+**The following figures are autocorrelations plots for the first two identified CNVs.** These plots are examples of what good autocorrelations plots look like with convergence on 0. 
+</em>
 
 #### Gelman Plots 
 Gelman Plots are another source for determining convergence. Gelman Plots show the Gelman-Rubin statistics as the sampling iterations progress along the six chains. The Gelman-Rubin statistics measures the variance between and within chains, therefore a value of 1 means there is no variation between chains.
