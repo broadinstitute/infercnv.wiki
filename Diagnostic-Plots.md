@@ -51,4 +51,8 @@ Summary tables are created for each CNV region. These summery tables contain the
 The **Geweke** convergence diagnostic is a Z-score that reveals whether convergence is occurring. This is a Z-score with Normal(0,1), values 1.96 or more extreme are considered significant and therefore not converging.
 The **95% credibility interval** is given by the 2.5%, 50%, 97.5% quantiles. 
 
+<em>
+
+**Summary table for the first predicted CNV.** Mean, Standard Deviation, 95% CI, Median, Geweke Diagnostic with Fraction In 1st Window = 0.1 and 2nd Window = 0.5
+</em>
 <img src="images/summaryTable.png" />
