@@ -18,7 +18,7 @@ Density show the posterior distribution of the simulated values and should appea
 <img align="left" src="images/CNVDensityTrace.png" width="320" />
 <em>
 
-The following figures are trace and density plots for discrete and continuous posterior distributions. the following figures come from the example data given by infercnv. 
+**The following figures are trace and density plots for discrete and continuous posterior distributions. The following figures come from the example data given by infercnv.**
 The left figure (epsilon) shows sampling of the predicted states for the first two cells in an identified CNV region, coming from a categorical distribution and Dirichlet prior. 
 The right figure (theta) shows sampling of the predicted state probability for the first two predicted CNVs given by a Dirichlet distribution. 
 </em>
