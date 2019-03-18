@@ -39,6 +39,11 @@ These plots are examples of what good autocorrelations plots look like with conv
 Gelman Plots are another source for determining convergence. Gelman Plots show the Gelman-Rubin statistics as the sampling iterations progress along the six chains. The Gelman-Rubin statistics measures the variance between and within chains, therefore a value of 1 means there is no variation between chains.
 A plot is created for each of the six chains, which corresponds to the CNV states probabilities (theta). If the chain is converging, the black line should converge onto the horizontal line stationary at 1. 
 <img src="images/GelmanPlot.png" />
+<em>
+
+**The following figures are Gelman plots for the first two identified CNVs.**
+ These plots are examples of what good Gelman plots look like with convergence on 1. 
+</em>
 
 
 #### Summary Tables 
