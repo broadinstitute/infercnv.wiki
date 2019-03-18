@@ -23,7 +23,7 @@ The left figure (epsilon) shows sampling of the predicted states for the first t
 The right figure (theta) shows sampling of the predicted state probability for the first two predicted CNVs given by a Dirichlet distribution. 
 </em>
 
-<br><br><br><br><br><br><br>
+<br><br>
 
 #### Autocorrelation plots 
 Autocorrelation plots are a way to evaluate the randomness of the data, comparing simulated values at a specific iteration to previous iterations (lags). Autocorrelation plots show the correlation coefficients, a value between 1 and -1. values around 1 and -1 show correlation while values around 0 show no correlation. 
