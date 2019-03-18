@@ -30,7 +30,9 @@ Autocorrelation plots are a way to evaluate the randomness of the data, comparin
 
 <img src="images/AutocorrellationPlots.png" />
 <em>
-**The following figures are autocorrelations plots for the first two identified CNVs.** These plots are examples of what good autocorrelations plots look like with convergence on 0. 
+
+**The following figures are autocorrelations plots for the first two identified CNVs.**
+These plots are examples of what good autocorrelations plots look like with convergence on 0. 
 </em>
 
 #### Gelman Plots 
