@@ -14,7 +14,8 @@ install.packages(packageurl, repos=NULL, type="source")
 
 Try running the following from within R:
 
-```
+```R
+devtools::install_github("broadinstitute/infercnvNGCHM")
 devtools::install_github("bmbroom/tsvio")
 devtools::install_github("bmbroom/NGCHMR", ref="stable")
 ```
