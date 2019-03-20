@@ -15,6 +15,7 @@ In order to create the NG-CHM file, the R library **infercnvNGCHM** along with *
 
 ```R
 install.packages("devtools")
+devtools::install_github("broadinstitute/infercnvNGCHM")
 devtools::install_github("bmbroom/tsvio")
 devtools::install_github("bmbroom/NGCHMR", ref="stable")
 ```
