@@ -20,7 +20,7 @@ devtools::install_github("bmbroom/tsvio")
 devtools::install_github("bmbroom/NGCHMR", ref="stable")
 ```
 
-## Installing inferCNV
+# Installing inferCNV
 
 There are several options for installing inferCNV. Choose whichever you prefer:
 
