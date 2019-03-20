@@ -11,7 +11,7 @@ InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the u
 <a name='quick_start'></a>
 ## Quick Start
 
-See [Installing inferCNV](Installing_inferCNV) for installation instructions. You have several choices.
+See [Installing inferCNV](Installing-infercnv) for installation instructions. You have several choices.
 
 Then move into the inferCNV folder and call the following function: 
 
