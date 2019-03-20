@@ -47,7 +47,7 @@ If installing from directly within R, you can instead use the following command 
 
 ```
 library("devtools")
-install_github("broadinstitute/inferCNV")
+devtools::install_github("broadinstitute/infercnv", ref="RELEASE_0_99_4")
 ```
 
 ### Option C: Install inferCNV by pulling the code using git followed by source installation:
