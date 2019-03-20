@@ -12,7 +12,7 @@ install.packages(packageurl, repos=NULL, type="source")
 ````
 ### NGHCM
 
-Try running the following from within R:
+To use the interactive Next Generation Clustering Heat Map, the package **infercnvNGCHM** along with **NGCHM** and **tsvio**. Try running the following from within R:
 
 ```R
 devtools::install_github("broadinstitute/infercnvNGCHM")
