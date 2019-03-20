@@ -1,5 +1,6 @@
 * [InferCNV Home](Home)
 * [Quick Start](https://github.com/broadinstitute/inferCNV/wiki#quick_start)
+* [Installing inferCNV](Installing-infercnv)
 * [Running InferCNV](Running-InferCNV)
 * [Applying Noise Filters](De-noising-Filters)
 * [Predicting CNV via HMM](inferCNV-HMM-based-CNV-Prediction-Methods)
