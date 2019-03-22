@@ -12,9 +12,12 @@ More precise details are provided below:
 
 The rows of the both heat maps correspond to the cells.
 
-The heat maps are separated horizontally between reference and non-reference cells (or observations) with a central color bar indicating different chromsome regions (by color change). The very top heat map is comprised of reference observations. The lower heat map contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
+The heat maps are separated horizontally between reference and non-reference cells (or observations) with a central color bar indicating different chromosome regions (by color change). The very top heat map is comprised of reference observations. The lower heat map contains non-reference cells (observations) ordered using hierarchical clustering (euclidean distance, average linkage).
 
-The ordering and grouping of cells is determined by specified clustering algorithm and grouping according to the cell annotations file ( [see details](TODO) ).
+The ordering and grouping of cells is determined by specified clustering algorithm and grouping according to the cell annotations file. Depending on whether the group_by_cluster option is used or not, there are a few differences:
+- If group_by_cluster=FALSE, the dendrogram on the left is a hierarchical clustering of all non-reference cells. The first color column indicates the subdivisions of the dendrogram by cutting it in k_obs_groups groups. The second color column indicates the annotation matching to each cell from the input provided.
+- If group_by_cluster=TRUE, the dendrogram on the left is a 'linear concatenation' of the dendrograms for each type of non-reference cells (the root of the dendrogram is linked to the root of each type's dendrogram, which leads to having all of them on the same level). The first color column is of a single color as k_obs_groups is not used when clustering by annotation. The second color column indicates the annotation matching to each cell from the input provided, and there should not be any mix since the cells have been clustered by the same annotation.
+
 
 #### Columns
 
