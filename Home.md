@@ -1,10 +1,10 @@
-# InferCNV: Inferring copy number variation from tumor single cell RNA-Seq data
+# InferCNV: Inferring copy number alterations from tumor single cell RNA-Seq data
 
 <img src="images/infercnv.logo.png" width=600 />
 
-InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence for large-scale chromosomal copy number variations, such as gains or deletions of entire chromosomes or large segments of chromosomes.  This is done by exploring expression intensity of genes across positions of the genome in comparison to a set of reference 'normal' cells.  A heatmap is generated illustrating the relative expression intensities across each chromosome, and it often becomes readily apparent as to which regions of the genome are over-abundant or less-abundant as compared to normal cells.
+InferCNV is used to explore tumor single cell RNA-Seq data to identify evidence for somatic large-scale chromosomal copy number alterations, such as gains or deletions of entire chromosomes or large segments of chromosomes.  This is done by exploring expression intensity of genes across positions of tumor genome in comparison to a set of reference 'normal' cells.  A heatmap is generated illustrating the relative expression intensities across each chromosome, and it often becomes readily apparent as to which regions of the tumor genome are over-abundant or less-abundant as compared to that of normal cells.
 
-InferCNV provides access to several residual expression filters to explore minimizing noise and further revealing the signal supporting CNV.  Additionally, inferCNV includes methods to predict CNV regions and define cell clusters according to patterns of heterogeneity.  
+InferCNV provides access to several residual expression filters to explore minimizing noise and further revealing the signal supporting CNA.  Additionally, inferCNV includes methods to predict CNA regions and define cell clusters according to patterns of heterogeneity.  
 
 InferCNV is one component of the TrinityCTAT toolkit focused on leveraging the use of RNA-Seq to better understand cancer transcriptomes. To find out more about Trinity CTAT please visit [TrinityCTAT.](https://github.com/NCIP/Trinity_CTAT/wiki)
 
