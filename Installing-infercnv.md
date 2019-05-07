@@ -16,11 +16,20 @@ rjags is a way for R to communicate with JAGS for the Gibbs sampling process, an
 install.packages("rjags")
 ```
 
-# Installing inferCNV
+# Installing infercnv
 
 There are several options for installing inferCNV. Choose whichever you prefer:
 
-### Option A: Install inferCNV from the Release tar.gz file
+### Option A: Install infercnv from BioConductor (preferred)
+From within R, run the following:
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+     install.packages("BiocManager")
+BiocManager::install("infercnv")
+```
+
+
+#### Option B: Install infercnv from the Release tar.gz file
 
 If installing using command line, download the [latest release of InferCNV](https://github.com/broadinstitute/inferCNV/releases).
 Then use the following command on command line.
@@ -29,22 +38,22 @@ Then use the following command on command line.
 R CMD install infercnv.tar.gz
 ```
 
-### Option B: Install inferCNV from within R using devtools
+#### Option C: Install infercnv from within R using devtools
 
 If installing from directly within R, you can instead use the following command from within R.
 
 ```
 library("devtools")
-devtools::install_github("broadinstitute/infercnv", ref="RELEASE_0_99_4")
+devtools::install_github("broadinstitute/infercnv", ref="RELEASE_3_9")
 ```
 
-### Option C: Install inferCNV by pulling the code using git followed by source installation:
+#### Option D: Install inferCNV by pulling the code using git followed by source installation:
 
 Alternatively, you can pull the code from github and install it like so:
 
 ```
-git clone https://github.com/broadinstitute/inferCNV
-cd inferCNV
+git clone https://github.com/broadinstitute/infercnv
+cd infercnv
 R
 > install.packages("./", repos=NULL, type="source")
 ```
