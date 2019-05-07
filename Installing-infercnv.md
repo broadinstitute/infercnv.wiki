@@ -2,19 +2,27 @@
 
 ## Installing pre-requisites:
 
+<!--
 ### JAGS & rjags 
 
 In order to run infercnv, **JAGS** (Just Another Gibbs Sampler) along with the R package **rjags** must be installed. 
+-->
 
-#### 1. Install JAGS
-First, install the [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/) package.  This can be installed for Mac, Windows, or Linux. Be sure to download and install the corresponding package matching your OS.
+### JAGS 
 
+In order to run infercnv, **JAGS** (Just Another Gibbs Sampler) must be installed.
+
+#### Install JAGS
+Install the [JAGS](https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/) package.  This can be installed for Mac, Windows, or Linux. Be sure to download and install the corresponding package matching your OS.
+
+<!--
 #### 2. Install rjags
 
 rjags is a way for R to communicate with JAGS for the Gibbs sampling process, and can be installed preforming the following in R: 
 ```R
 install.packages("rjags")
 ```
+-->
 
 # Installing infercnv
 
