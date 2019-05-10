@@ -46,7 +46,7 @@ This will run inferCNV on test example data and should produce the figure at the
 ## Software Requirements
 - Python
 - R (tested in R version 3.5.1 (2018-07-02) -- "Feather Spray")
-- R libraries required include: RColorBrewer, gplots, futile.logger, stats, utils, methods, ape, Matrix, Seurat, binhf, fastcluster
+- R libraries required include: grDevices, RColorBrewer, gplots, futile.logger, stats, utils, methods, ape, Matrix, fastcluster, dendextend, dplyr, HiddenMarkov, ggplot2, edgeR, coin, caTools, reshape, rjags, fitdistrplus, future, foreach, doParallel, BiocGenerics, SummarizedExperiment, SingleCellExperiment, tidyr, parallel, coda, gridExtra, argparse
 
 ## Data requirements
 
