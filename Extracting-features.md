@@ -1,6 +1,7 @@
 # Extracting HMM Features
 
 If you have run inferCNV with the HMM predictions enabled, it is possible to extract a range of feature vectors such as the proportion of expressed genes part of a CNV in a given chromosome per cell, which cells have gains in a given chromosome, or which cells have the largest CNVs (in number of expressed genes).
+
 The feature vectors are exported as a table "map_metadata_from_infercnv.txt" to be used with any other analysis. If you have a Seurat object matching the same data, you can also provide it to inferCNV to add the information to its meta.data field to easily display it on a tSNE or UMAP.
 
 ```R
