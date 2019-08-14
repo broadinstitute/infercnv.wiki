@@ -15,3 +15,4 @@
 * [More inferCNV example data sets](Additional-InferCNV-Examples)
 * [Using 10x data](infercnv-10x)
 * [Interactively navigating data using the Next Generation Heatmap Viewer](Next-Generation-Clustered-Heat-Map)
+* [Extracting HMM features](Extracting-features)
