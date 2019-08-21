@@ -39,3 +39,18 @@ dev.off()
 <img src="images/proportion_scaled_loss_20.png" />
 
 
+```R
+png("top_loss_2.png", width=1920, height=1920, res=288)
+DimPlot(seurat_added, reduction="tsne", group.by="top_loss_2", pt.size=0.5 )
+dev.off()
+```
+<img src="images/top_loss_2.png" />
+
+
+```R
+png("top_loss_5.png", width=1920, height=1920, res=288)
+DimPlot(seurat_added, reduction="tsne", group.by="top_loss_5", pt.size=0.5 )
+dev.off()
+```
+<img src="images/top_loss_5.png" />
+
