@@ -4,6 +4,13 @@ Below provides an example of how you might generate a counts matrix for use with
 
 Here, we'll use [Seurat](https://satijalab.org/seurat/) for converting 10x count data to a compatible matrix format.
 
+## Quick version
+```
+counts_matrix = as.matrix(seurat_obj@assays$RNA@counts[,colnames(seurat_obj)])
+```
+
+
+## More modular version
 ```
 library(Seurat)                                                                                           
                                                                                                           
