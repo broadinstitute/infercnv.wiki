@@ -16,7 +16,12 @@ docker run --rm -it -v `pwd`:`pwd` trinityctat/infercnv:latest bash
 
 ### Using Singularity
 
-Generate a Singularity image from the docker repo:
+Download the pre-built image from https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/InferCNV/ :
+```
+wget https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/InferCNV/infercnv.X.Y.Z.simg
+```
+
+Or generate a Singularity image from the docker repo:
 ```bash
 sudo singularity build infercnv.latest.simg docker://trinityctat/infercnv:latest
 ```
