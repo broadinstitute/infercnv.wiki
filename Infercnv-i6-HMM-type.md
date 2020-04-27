@@ -10,12 +10,12 @@
 
 The inferCNV i6 HMM is a six-state CNV model that predicts the following CNV levels:
 
-- 0x: complete loss
-- 0.5x: loss of one copy
-- 1x: neutral
-- 1.5x: addition of one copy
-- 2x: addition of two copies
-- 3x: essentially a placeholder for >2x copies but modeled as 3x.
+- State 1: 0x: complete loss
+- State 2: 0.5x: loss of one copy
+- State 3: 1x: neutral
+- State 4: 1.5x: addition of one copy
+- State 5: 2x: addition of two copies
+- State 6: 3x: essentially a placeholder for >2x copies but modeled as 3x.
 
 The model structure is illustrated below:
 
