@@ -1,6 +1,14 @@
+# Table of Contents   
+* [Running InferCNV](#running-infercnv)  
+  * [2 steps execution](#infercnv-2-step-execution)  
+  * [Step by step execution](#infercnv-step-by-step-exploratory-execution)   
+  * [WebApp (R shiny)](#infercnv-webapp-r-shiny) 
+* [Interactive Data Exploration](#interactive-data-exploration)
+
 # Running InferCNV
 
 InferCNV can be run via a simple 2-step protocol, or can be run step-by-step with customization for more exploratory purposes.
+
 
 ## InferCNV 2-step execution:
 
@@ -73,6 +81,13 @@ The detailed steps of the inferCNV algorithm involve the following:
 - the log transformation is reverted.  This makes the evidence for amplification or deletion more symmetrical around the mean.  (note, with loss or gain of one copy, corresponding values 0.5 and 1.5 are not symmetrical in log space.  Instead, 0.5 and 2 are symmetrical in log space.  Hence, we invert the log transformation to better reflect symmetry in gains and losses).
 
 The above generates the 'preliminary infercnv object'.  The most obvious signal supporting CNVs is generally apparent in this representation.  [Additional filtering](De-noising-Filters) can be applied as a way of improving the signal to noise ratio.  Also, CNV regions can be [predicted using HMMs](inferCNV-HMM-based-CNV-Prediction-Methods).
+
+
+## InferCNV WebApp (R Shiny)
+
+InferCNV can now be run through a WebApp that makes it easier to set the most important settings, while still allowing in detail configuration if desired. The WebApp is freely available on [github](https://github.com/broadinstitute/infercnvApp/wiki).
+
+![](https://raw.githubusercontent.com/wiki/broadinstitute/infercnvApp/images/HomePage.png)
 
 
 # Interactive Data Exploration
