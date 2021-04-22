@@ -3,7 +3,9 @@
   * [2 steps execution](#infercnv-2-step-execution)  
   * [Step by step execution](#infercnv-step-by-step-exploratory-execution)   
   * [WebApp (R shiny)](#infercnv-webapp-r-shiny) 
+  * [Run on Terra](#terra)
 * [Interactive Data Exploration](#interactive-data-exploration)
+
 
 # Running InferCNV
 
@@ -88,6 +90,10 @@ The above generates the 'preliminary infercnv object'.  The most obvious signal 
 InferCNV can now be run through a WebApp that makes it easier to set the most important settings, while still allowing in detail configuration if desired. The WebApp is freely available on [github](https://github.com/broadinstitute/infercnvApp/wiki).
 
 ![](https://raw.githubusercontent.com/wiki/broadinstitute/infercnvApp/images/HomePage.png)
+
+## Terra
+
+InferCNV can also be run on the cloud using [Terra](https://app.terra.bio/). A featured workspace that illustrates running inferCNV is available [here](https://app.terra.bio/#workspaces/ctat-firecloud/infercnv).
 
 
 # Interactive Data Exploration
