@@ -18,6 +18,8 @@ seurat_obj = infercnv::add_to_seurat(infercnv_output_path=path_to_your_infercnv_
 Using Seurat's methods, you can then plot the different results to check their repartition.
 In the following examples, the Seurat object contains a tSNE plot, and the cells are from 4 different patients.
 
+Note: For scaled duplication, the value can go above 1 in cases where more than 2/3 of the chromosome has 3+ copies gained. You can adjust the limits to c(0,1.5) in those cases.
+
 ```R
 png("proportion_scaled_dupli_9.png")
 FeaturePlot(seurat_obj, reduction="tsne", features="proportion_scaled_dupli_9") + ggplot2::scale_colour_gradient(low="lightgrey", high="blue", limits=c(0,1))
