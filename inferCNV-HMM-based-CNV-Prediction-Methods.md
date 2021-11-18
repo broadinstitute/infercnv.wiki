@@ -5,12 +5,12 @@ We currently support two models for HMM-based CNV prediction, what we refer to a
 - [i3 HMM](infercnv-i3-HMM-type): a three-state CNV model representing deletion, neutral, and amplification states.  This is very similar to the three-state model used by [HoneyBADGER](https://github.com/JEFworks/HoneyBADGER). This method leverages characteristics of the tumor cells residual expression intensities under the assumption that most signal corresponds to 'normal' and outlier intensities correspond to CNV.
 
 - [i6 HMM](infercnv-i6-HMM-type): a six-state CNV model that predicts the following CNV levels:
-    - 0x: complete loss
-    - 0.5x: loss of one copy
-    - 1x: neutral
-    - 1.5x: addition of one copy
-    - 2x: addition of two copies
-    - 3x: essentially a placeholder for >2x copies but modeled as 3x.
+    - state 1 : 0x = complete loss
+    - state 2 : 0.5x = loss of one copy
+    - state 3 : 1x = neutral
+    - state 4 : 1.5x = addition of one copy
+    - state 5 : 2x = addition of two copies
+    - state 6 : 3x = essentially a placeholder for >2x copies but modeled as 3x.
 
 The i6 HMM uses characteristics of the normal (reference) cells to generate an 'in silico spike-in' of single cell expression data containing varying levels of CNV that match the above six states.  This 'in silico spike-in' data progresses through the inferCNV processing steps along with the input data, and the resulting 'in silico spike-in' residual expression intensities are used to calibrate the HMM emission states for each of the corresponding CNV levels.  
 
@@ -28,12 +28,12 @@ The formatting is like so:
 
 ```
 cell_group_name                         cnv_name        state   chr     start   end
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     chr1    3696784 144612683
-malignant_MGH36.malignant_MGH36_s1      chr1-region_4   1.5     chr1    151336778       156213123
-malignant_MGH36.malignant_MGH36_s1      chr3-region_7   1.5     chr3    3168600 10285427
-malignant_MGH36.malignant_MGH36_s1      chr3-region_9   1.5     chr3    45429998        49460186
-malignant_MGH36.malignant_MGH36_s1      chr4-region_11  0.5     chr4    53179   187134610
-malignant_MGH36.malignant_MGH36_s1      chr5-region_13  1.5     chr5    134181370       177037348
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     chr1    3696784 144612683
+malignant_MGH36.malignant_MGH36_s1      chr1-region_4   4     chr1    151336778       156213123
+malignant_MGH36.malignant_MGH36_s1      chr3-region_7   4     chr3    3168600 10285427
+malignant_MGH36.malignant_MGH36_s1      chr3-region_9   4     chr3    45429998        49460186
+malignant_MGH36.malignant_MGH36_s1      chr4-region_11  2     chr4    53179   187134610
+malignant_MGH36.malignant_MGH36_s1      chr5-region_13  4     chr5    134181370       177037348
 ...
 ```
 
@@ -57,13 +57,13 @@ malignant_MGH36.malignant_MGH36_s1      MGH36_P8_H09
 
 ```
 cell_group_name                         gene_region_name state   gene    chr     start   end
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     DFFB    chr1    3696784 3713068
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     C1orf174        chr1    3773845 3801993
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     RPL22   chr1    3805689 3816857
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     ICMT    chr1    6241329 6269449
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     ACOT7   chr1    6281253 6296032
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     NOL9    chr1    6324329 6454451
-malignant_MGH36.malignant_MGH36_s1      chr1-region_2   0.5     KLHL21  chr1    6581407 6614595
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     DFFB    chr1    3696784 3713068
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     C1orf174        chr1    3773845 3801993
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     RPL22   chr1    3805689 3816857
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     ICMT    chr1    6241329 6269449
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     ACOT7   chr1    6281253 6296032
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     NOL9    chr1    6324329 6454451
+malignant_MGH36.malignant_MGH36_s1      chr1-region_2   2     KLHL21  chr1    6581407 6614595
 ...
 ```
 
@@ -74,9 +74,9 @@ grep EGFR HMM_CNV_predictions.HMMi6.hmm_mode-samples.Pnorm_0.5.pred_cnv_genes.da
 ```
 and we find:
 ```
-malignant_MGH36.malignant_MGH36_s1	chr7-region_16	2	EGFR	chr7	54819943	54827667
-malignant_93.malignant_93_s1	chr7-region_109	1.5	EGFR	chr7	54819943	54827667
-malignant_97.malignant_97_s1	chr7-region_160	1.5	EGFR	chr7	54819943	54827667
+malignant_MGH36.malignant_MGH36_s1	chr7-region_16	5	EGFR	chr7	54819943	54827667
+malignant_93.malignant_93_s1	chr7-region_109	4	EGFR	chr7	54819943	54827667
+malignant_97.malignant_97_s1	chr7-region_160	4	EGFR	chr7	54819943	54827667
 ```
 
 so it appears that EGFR is predicted to be amplified as part of a larger CNV region containing one extra copy in samples: malignant_93.malignant_93 and malignant_97.malignant_97, and a CNV at 2x duplication in sample malignant_MGH36.malignant_MGH36.
