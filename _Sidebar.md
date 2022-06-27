@@ -16,3 +16,5 @@
 * [Using 10x data](infercnv-10x)
 * [Interactively navigating data using the Next Generation Heatmap Viewer](Next-Generation-Clustered-Heat-Map)
 * [Extracting HMM features](Extracting-features)
+* FAQ and common issues
+   * [Infercnv runs successfully and generated plots, but they are blank](Infercnv-runs-successfully-and-generated-plots-but-they-are-blank)
