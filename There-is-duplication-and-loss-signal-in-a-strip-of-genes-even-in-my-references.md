@@ -1,0 +1,1 @@
+If your reference cells have signal for both duplication and loss in a strip of genes and loss signal in the same region of the observations, some known regions where this occurs are the cluster of MHC genes on chr6 in human and chr17 in mouse.
