@@ -18,3 +18,4 @@
 * [Extracting HMM features](Extracting-features)
 * FAQ and common issues
    * [Infercnv runs successfully and generated plots, but they are blank](Infercnv-runs-successfully-and-generated-plots-but-they-are-blank)
+   * [There is duplication and loss signal in a strip of genes even in my references](There-is-duplication-and-loss-signal-in-a-strip-of-genes-even-in-my-references)
