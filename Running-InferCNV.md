@@ -1,7 +1,8 @@
 # Table of Contents   
 * [Running InferCNV](#running-infercnv)  
-  * [2 steps execution](#infercnv-2-step-execution)  
-  * [Step by step execution](#infercnv-step-by-step-exploratory-execution)   
+  * [2 steps execution overview](#infercnv-2-step-execution-overview)
+  * [Infercnv video tutorial](#Infercnv-video-tutorial)
+  * [Step by step execution](#infercnv-step-by-step-exploratory-execution)  
   * [WebApp (R shiny)](#infercnv-webapp-r-shiny) 
   * [Run on Terra](#terra)
 * [Interactive Data Exploration](#interactive-data-exploration)
@@ -12,7 +13,7 @@
 InferCNV can be run via a simple 2-step protocol, or can be run step-by-step with customization for more exploratory purposes.
 
 
-## InferCNV 2-step execution:
+## InferCNV 2-step execution overview:
 
 Creating an InferCNV object based on your three required inputs: the read count matrix, cell type annotations, and the gene ordering file:
 
@@ -49,6 +50,12 @@ The cutoff value determines which genes will be used for the infercnv analysis. 
 The out_dir is given an output directory name. If the directory doesn't exist, it will be created directly.
 
 The 'cluster_by_groups' setting indicates to perform separate clustering for the tumor cells according to the patient type, as defined in the cell annotations file.
+
+
+## Infercnv video tutorial
+
+A **video** tutorial giving on overview of infercnv features and how to run an analysis can be found below **(click on the image)**:
+[![Tutorial: Running infercnv](http://img.youtube.com/vi/-qOcHAavZT8/0.jpg)](http://www.youtube.com/watch?v=-qOcHAavZT8 "Tutorial: Running infercnv")
 
 
 ## InferCNV step-by-step exploratory execution:
