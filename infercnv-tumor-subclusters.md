@@ -18,7 +18,7 @@ The methods available for defining tumor subclusters will continue to be expande
 
 The parameters that impact the hierarchical clustering based tree partitioning include:
 
-- 'infercnv::run(hclust_method='ward.D2')  : the clustering method to use.  All built-in R hclust methods are supported.  We find 'ward.D2' (default) to work best.
+- 'infercnv::run(hclust_method='ward.D2')  : the clustering method to use.  All built-in R hclust methods are supported: ("ward.D", "ward.D2", "single", "complete", "average", "mcquitty", "median", "centroid").  We find 'ward.D2' (default) to work best.
 
 - 'infercnv::run(tumor_subcluster_partition_method='random_trees') : method used for partitioning the hierarchical clustering tree.  Options include ('random_trees', 'qnorm').  These are described further below.  Both methods rely on the 'infercnv::run(tumor_subcluster_pval=0.05)' setting for determining cut-points in the hierarchical tree.
 
