@@ -1,6 +1,6 @@
 # InferCNV: Inferring copy number alterations from tumor single cell RNA-Seq data
 
->Please note, development and support of InferCNV is on hiatus due to lack of funding and related resources.
+>**Please note, development and support of InferCNV is on hiatus due to lack of funding and related resources.**
 
 <img src="https://raw.githubusercontent.com/wiki/broadinstitute/infercnv/images/infercnv.logo.png" width=600 />
 
