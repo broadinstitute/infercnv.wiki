@@ -1,10 +1,11 @@
 # (Deprecated) InferCNV: Inferring copy number alterations from tumor single cell RNA-Seq data
 
-## Try InferCNA instead
+## Try InferCNA, CopyKAT, or Numbat instead
 
 ***********************************************
->InferCNV is no longer supported. Please explore a newer tool: InferCNA (https://jlaffy.github.io/infercna/)[https://jlaffy.github.io/infercna/)
+>InferCNV is no longer supported. Please explore alternatives such as InferCNA (https://jlaffy.github.io/infercna/)[https://jlaffy.github.io/infercna/), (copykat)[https://github.com/navinlabcode/copykat], and [numbat](https://github.com/kharchenkolab/numbat) 
 ***********************************************
+
 
 <img src="https://raw.githubusercontent.com/wiki/broadinstitute/infercnv/images/infercnv.logo.png" width=600 />
 
