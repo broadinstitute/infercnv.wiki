@@ -88,10 +88,8 @@ The following figure should be produced by the Quick Start instructions. This fi
 Now that you've gotten the example to work, use the menu in the upper right to navigate to the more detailed descriptions and instructions for exploring your own data.
 
 
-## Questions, comments, etc?  Contact us
+## Related methods to explore
 
-Please connect with us on our Trinity-CTAT forum at <https://groups.google.com/forum/#!forum/trinity_ctat_users>
-
-## Funding
-
-Funding for the inferCNV project is provided by [NCI ITCR](https://itcr.cancer.gov/) as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki).
+- CopyKAT (https://github.com/navinlabcode/copykat)[https://github.com/navinlabcode/copykat]
+- Numbat (https://github.com/kharchenkolab/numbat)[https://github.com/kharchenkolab/numbat]
+- InferCNA (https://jlaffy.github.io/infercna/)[https://jlaffy.github.io/infercna/]
